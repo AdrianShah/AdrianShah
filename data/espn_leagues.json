@@ -447,6 +447,10 @@
     "name": "USL Cup",
     "slug": "usa.usl.l1.cup"
   },
+  "22902": {
+    "name": "FIFA Intercontinental Cup",
+    "slug": "fifa.intercontinental_cup"
+  },
   "22947": {
     "name": "Concacaf Central American Cup",
     "slug": "concacaf.central.american.cup"
