@@ -2043,5 +2043,29 @@
     "winner": "draw",
     "score": "3-3",
     "finishedAt": "2026-11-27T23:39:19.022Z"
+  },
+  "espn:soccer:all:401882789": {
+    "sport": "soccer",
+    "competition": "Spanish LALIGA",
+    "a": "Real Madrid",
+    "b": "Alavés",
+    "scheduledAt": "2026-11-28T20:00:00.000Z",
+    "aLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
+    "bLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/96.png",
+    "winner": "Alavés",
+    "score": "1-2",
+    "finishedAt": "2026-11-28T23:52:27.377Z"
+  },
+  "espn:soccer:all:401882793": {
+    "sport": "soccer",
+    "competition": "Spanish LALIGA",
+    "a": "Elche",
+    "b": "Atlético Madrid",
+    "scheduledAt": "2026-11-28T17:30:00.000Z",
+    "aLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3751.png",
+    "bLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/1068.png",
+    "winner": "Atlético Madrid",
+    "score": "2-3",
+    "finishedAt": "2026-11-28T23:52:27.436Z"
   }
 }
