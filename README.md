@@ -137,9 +137,9 @@ Second Year **Computer Engineering** student at **York University** and a full-s
 <!-- COMMITS:AUTO:START -->
 <table>
 <tr><th>When</th><th>Repo</th><th>Commit</th><th>Message</th></tr>
-<tr><td>2026-11-27</td><td><a href="https://github.com/AdrianShah/Hivelane"><code>Hivelane</code></a></td><td><a href="https://github.com/AdrianShah/Hivelane/commit/42e8bcf187468bf1841ab1238984a85d9cd0f706"><code>42e8bcf</code></a></td><td>Merge pull request #121 from AdrianShah/chore/hivelane-rena…</td></tr>
-<tr><td>2026-11-28</td><td><a href="https://github.com/AdrianShah/Hivelane"><code>Hivelane</code></a></td><td><a href="https://github.com/AdrianShah/Hivelane/commit/f50484f77b80d4c59219cea8624f0caf2367cc4f"><code>f50484f</code></a></td><td>Prompt blame tests: decode git output as UTF-8, not the loc…</td></tr>
-<tr><td>2026-11-26</td><td><a href="https://github.com/AdrianShah/Hivelane"><code>Hivelane</code></a></td><td><a href="https://github.com/AdrianShah/Hivelane/commit/454624e95f1b2634eac3c8f6ad4a2137f0013dba"><code>454624e</code></a></td><td>Dashboard: keep the invite secret in memory only  The invit…</td></tr>
+<tr><td>2026-11-28</td><td><a href="https://github.com/AdrianShah/Hivelane"><code>Hivelane</code></a></td><td><a href="https://github.com/AdrianShah/Hivelane/commit/34b8daaa361a455c37489792ecdf1c3f82c7ee82"><code>34b8daa</code></a></td><td>Merge pull request #128 from AdrianShah/feat/merge-order  M…</td></tr>
+<tr><td>2026-11-28</td><td><a href="https://github.com/AdrianShah/Hivelane"><code>Hivelane</code></a></td><td><a href="https://github.com/AdrianShah/Hivelane/commit/f91e38354fd19baeba7822fe2582128a521b69d3"><code>f91e383</code></a></td><td>Merge pull request #130 from AdrianShah/feat/outcome-calibr…</td></tr>
+<tr><td>2026-11-28</td><td><a href="https://github.com/AdrianShah/Hivelane"><code>Hivelane</code></a></td><td><a href="https://github.com/AdrianShah/Hivelane/commit/17007008b70dff71ebd731485a7adaf262745a07"><code>1700700</code></a></td><td>Merge pull request #129 from AdrianShah/fix/smoke-logs  Smo…</td></tr>
 </table>
 <!-- COMMITS:AUTO:END -->
 
