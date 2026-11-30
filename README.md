@@ -153,9 +153,13 @@ Second Year **Computer Engineering** student at **York University** and a full-s
 My calls on upcoming matches, made on my phone and stored in [`data/picks.json`](./data/picks.json).
 
 <!-- PREDICTIONS:AUTO:START -->
-<table align="center"><tr><td align="center" width="38%"><img src="https://a.espncdn.com/i/teamlogos/soccer/500/11553.png" width="56" height="56" alt="" /><br/><b>Aris</b></td><td align="center" width="24%">vs<br/><sub>Greek Super League<br/>0-2</sub></td><td align="center" width="38%"><img src="https://a.espncdn.com/i/teamlogos/soccer/500/435.png" width="56" height="56" alt="" /><br/><b>Olympiacos</b></td></tr><tr><td colspan="3" align="center">Latest result: ✅ picked <b>Olympiacos</b></td></tr></table>
+<table align="center"><tr><td align="center" width="38%"><img src="https://a.espncdn.com/i/teamlogos/soccer/500/2925.png" width="56" height="56" alt="" /><br/><b>Cagliari</b></td><td align="center" width="24%">vs<br/><sub>Italian Serie A<br/>Today 2:45 PM EST</sub></td><td align="center" width="38%"><img src="https://a.espncdn.com/i/teamlogos/soccer/500/103.png" width="56" height="56" alt="" /><br/><b>AC Milan</b></td></tr><tr><td colspan="3" align="center">🎯 <b>My pick: AC Milan</b></td></tr></table>
 
 <p align="center"><b>Record: 119/176 (68%)</b> · Basketball: 11/13 (85%) · NBA: 2/3 (67%) · NHL: 1/2 (50%) · Soccer: 105/158 (66%)</p>
+
+| When | Match | Competition | My pick | Model |
+|---|---|---|---|---|
+| Nov 30, 2026 | <img src="https://a.espncdn.com/i/teamlogos/soccer/500/2925.png" width="20" height="20" alt="" /> Cagliari vs <img src="https://a.espncdn.com/i/teamlogos/soccer/500/103.png" width="20" height="20" alt="" /> AC Milan | Italian Serie A | <img src="https://a.espncdn.com/i/teamlogos/soccer/500/103.png" width="20" height="20" alt="" /> AC Milan | <img src="https://a.espncdn.com/i/teamlogos/soccer/500/103.png" width="20" height="20" alt="" /> AC Milan <sub>58%</sub> |
 
 <details><summary>Recent results</summary>
 
