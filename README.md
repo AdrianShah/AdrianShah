@@ -160,6 +160,7 @@ My calls on upcoming matches, made on my phone and stored in [`data/picks.json`]
 | When | Match | Competition | My pick | Model |
 |---|---|---|---|---|
 | Nov 30, 2026 | <img src="https://a.espncdn.com/i/teamlogos/soccer/500/2925.png" width="20" height="20" alt="" /> Cagliari vs <img src="https://a.espncdn.com/i/teamlogos/soccer/500/103.png" width="20" height="20" alt="" /> AC Milan | Italian Serie A | <img src="https://a.espncdn.com/i/teamlogos/soccer/500/103.png" width="20" height="20" alt="" /> AC Milan | <img src="https://a.espncdn.com/i/teamlogos/soccer/500/103.png" width="20" height="20" alt="" /> AC Milan <sub>58%</sub> |
+| Dec 1, 2026 | <img src="https://a.espncdn.com/i/teamlogos/soccer/500/110.png" width="20" height="20" alt="" /> Internazionale vs <img src="https://a.espncdn.com/i/teamlogos/soccer/500/3263.png" width="20" height="20" alt="" /> Genoa | Coppa Italia | <img src="https://a.espncdn.com/i/teamlogos/soccer/500/110.png" width="20" height="20" alt="" /> Internazionale | <img src="https://a.espncdn.com/i/teamlogos/soccer/500/110.png" width="20" height="20" alt="" /> Internazionale <sub>81%</sub> |
 
 <details><summary>Recent results</summary>
 
