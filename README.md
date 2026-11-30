@@ -137,9 +137,9 @@ Second Year **Computer Engineering** student at **York University** and a full-s
 <!-- COMMITS:AUTO:START -->
 <table>
 <tr><th>When</th><th>Repo</th><th>Commit</th><th>Message</th></tr>
-<tr><td>2026-11-28</td><td><a href="https://github.com/AdrianShah/Hivelane"><code>Hivelane</code></a></td><td><a href="https://github.com/AdrianShah/Hivelane/commit/34b8daaa361a455c37489792ecdf1c3f82c7ee82"><code>34b8daa</code></a></td><td>Merge pull request #128 from AdrianShah/feat/merge-order  M…</td></tr>
-<tr><td>2026-11-28</td><td><a href="https://github.com/AdrianShah/Hivelane"><code>Hivelane</code></a></td><td><a href="https://github.com/AdrianShah/Hivelane/commit/f91e38354fd19baeba7822fe2582128a521b69d3"><code>f91e383</code></a></td><td>Merge pull request #130 from AdrianShah/feat/outcome-calibr…</td></tr>
-<tr><td>2026-11-28</td><td><a href="https://github.com/AdrianShah/Hivelane"><code>Hivelane</code></a></td><td><a href="https://github.com/AdrianShah/Hivelane/commit/17007008b70dff71ebd731485a7adaf262745a07"><code>1700700</code></a></td><td>Merge pull request #129 from AdrianShah/fix/smoke-logs  Smo…</td></tr>
+<tr><td>2026-11-28</td><td><a href="https://github.com/AdrianShah/Hivelane"><code>Hivelane</code></a></td><td><a href="https://github.com/AdrianShah/Hivelane/commit/71ae70ccec527d0d9b418842d6bb9ef105a2024f"><code>71ae70c</code></a></td><td>Ghost merge: ignore CRLF vs LF when merging; Windows-safe t…</td></tr>
+<tr><td>2026-11-27</td><td><a href="https://github.com/AdrianShah/Hivelane"><code>Hivelane</code></a></td><td><a href="https://github.com/AdrianShah/Hivelane/commit/f8057ac8bdc1c0ebb70d8dd8ab75422d2e678f7d"><code>f8057ac</code></a></td><td>Update pydantic requirement from &lt;3,&gt;=2.14.3 to &gt;=2.14.4,&lt;3…</td></tr>
+<tr><td>2026-11-27</td><td><a href="https://github.com/AdrianShah/Hivelane"><code>Hivelane</code></a></td><td><a href="https://github.com/AdrianShah/Hivelane/commit/93e1273c1ba9a129db22efe26ebb638ec37c27a1"><code>93e1273</code></a></td><td>Bump redis from 8.1.0 to 8.2.0 in /server in the relay grou…</td></tr>
 </table>
 <!-- COMMITS:AUTO:END -->
 
