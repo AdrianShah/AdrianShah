@@ -153,19 +153,19 @@ Second Year **Computer Engineering** student at **York University** and a full-s
 My calls on upcoming matches, made on my phone and stored in [`data/picks.json`](./data/picks.json).
 
 <!-- PREDICTIONS:AUTO:START -->
-<table align="center"><tr><td align="center" width="38%"><img src="https://a.espncdn.com/i/teamlogos/soccer/500/11553.png" width="56" height="56" alt="" /><br/><b>Aris</b></td><td align="center" width="24%">vs<br/><sub>Greek Super League<br/>0-2</sub></td><td align="center" width="38%"><img src="https://a.espncdn.com/i/teamlogos/soccer/500/435.png" width="56" height="56" alt="" /><br/><b>Olympiacos</b></td></tr><tr><td colspan="3" align="center">Latest result: ✅ picked <b>Olympiacos</b></td></tr></table>
+<table align="center"><tr><td align="center" width="38%"><img src="https://a.espncdn.com/i/teamlogos/soccer/500/110.png" width="56" height="56" alt="" /><br/><b>Internazionale</b></td><td align="center" width="24%">vs<br/><sub>Coppa Italia<br/>Today 3:00 PM EST</sub></td><td align="center" width="38%"><img src="https://a.espncdn.com/i/teamlogos/soccer/500/3263.png" width="56" height="56" alt="" /><br/><b>Genoa</b></td></tr><tr><td colspan="3" align="center">🎯 <b>My pick: Internazionale</b></td></tr></table>
 
-<p align="center"><b>Record: 119/176 (68%)</b> · Basketball: 11/13 (85%) · NBA: 2/3 (67%) · NHL: 1/2 (50%) · Soccer: 105/158 (66%)</p>
+<p align="center"><b>Record: 120/177 (68%)</b> · Basketball: 11/13 (85%) · NBA: 2/3 (67%) · NHL: 1/2 (50%) · Soccer: 106/159 (67%)</p>
 
 | When | Match | Competition | My pick | Model |
 |---|---|---|---|---|
-| Nov 30, 2026 | <img src="https://a.espncdn.com/i/teamlogos/soccer/500/2925.png" width="20" height="20" alt="" /> Cagliari vs <img src="https://a.espncdn.com/i/teamlogos/soccer/500/103.png" width="20" height="20" alt="" /> AC Milan | Italian Serie A | <img src="https://a.espncdn.com/i/teamlogos/soccer/500/103.png" width="20" height="20" alt="" /> AC Milan | <img src="https://a.espncdn.com/i/teamlogos/soccer/500/103.png" width="20" height="20" alt="" /> AC Milan <sub>58%</sub> |
 | Dec 1, 2026 | <img src="https://a.espncdn.com/i/teamlogos/soccer/500/110.png" width="20" height="20" alt="" /> Internazionale vs <img src="https://a.espncdn.com/i/teamlogos/soccer/500/3263.png" width="20" height="20" alt="" /> Genoa | Coppa Italia | <img src="https://a.espncdn.com/i/teamlogos/soccer/500/110.png" width="20" height="20" alt="" /> Internazionale | <img src="https://a.espncdn.com/i/teamlogos/soccer/500/110.png" width="20" height="20" alt="" /> Internazionale <sub>80%</sub> |
 
 <details><summary>Recent results</summary>
 
 | Date | Match | Pick | Result | Me | Model |
 |---|---|---|---|---|---|
+| Nov 30, 2026 | <img src="https://a.espncdn.com/i/teamlogos/soccer/500/2925.png" width="20" height="20" alt="" /> Cagliari vs <img src="https://a.espncdn.com/i/teamlogos/soccer/500/103.png" width="20" height="20" alt="" /> AC Milan<br/><sub>Italian Serie A</sub> | <img src="https://a.espncdn.com/i/teamlogos/soccer/500/103.png" width="20" height="20" alt="" /> AC Milan | 0-1 | ✅ | ✅ <sub>AC Milan</sub> |
 | Nov 29, 2026 | <img src="https://a.espncdn.com/i/teamlogos/soccer/500/11553.png" width="20" height="20" alt="" /> Aris vs <img src="https://a.espncdn.com/i/teamlogos/soccer/500/435.png" width="20" height="20" alt="" /> Olympiacos<br/><sub>Greek Super League</sub> | <img src="https://a.espncdn.com/i/teamlogos/soccer/500/435.png" width="20" height="20" alt="" /> Olympiacos | 0-2 | ✅ | ✅ <sub>Olympiacos</sub> |
 | Nov 29, 2026 | <img src="https://a.espncdn.com/i/teamlogos/soccer/500/359.png" width="20" height="20" alt="" /> Arsenal vs <img src="https://a.espncdn.com/i/teamlogos/soccer/500/382.png" width="20" height="20" alt="" /> Manchester City<br/><sub>English Premier League</sub> | <img src="https://a.espncdn.com/i/teamlogos/soccer/500/359.png" width="20" height="20" alt="" /> Arsenal | 2-2 | ❌ | ❌ <sub>Arsenal</sub> |
 | Nov 28, 2026 | <img src="https://a.espncdn.com/i/teamlogos/soccer/500/86.png" width="20" height="20" alt="" /> Real Madrid vs <img src="https://a.espncdn.com/i/teamlogos/soccer/500/96.png" width="20" height="20" alt="" /> Alavés<br/><sub>Spanish LALIGA</sub> | <img src="https://a.espncdn.com/i/teamlogos/soccer/500/86.png" width="20" height="20" alt="" /> Real Madrid | 1-2 | ❌ | ❌ <sub>Real Madrid</sub> |
@@ -175,12 +175,11 @@ My calls on upcoming matches, made on my phone and stored in [`data/picks.json`]
 | Nov 27, 2026 | <img src="https://a.espncdn.com/i/teamlogos/soccer/500/137.png" width="20" height="20" alt="" /> Werder Bremen vs <img src="https://a.espncdn.com/i/teamlogos/soccer/500/268.png" width="20" height="20" alt="" /> Borussia Mönchengladbach<br/><sub>German Bundesliga</sub> | <img src="https://a.espncdn.com/i/teamlogos/soccer/500/268.png" width="20" height="20" alt="" /> Borussia Mönchengladbach | 3-3 | ❌ | ❌ <sub>Werder Bremen</sub> |
 | Nov 26, 2026 | <img src="https://a.espncdn.com/i/teamlogos/soccer/500/3101.png" width="20" height="20" alt="" /> FC Nordsjælland vs <img src="https://a.espncdn.com/i/teamlogos/soccer/500/443.png" width="20" height="20" alt="" /> Panathinaikos<br/><sub>UEFA Conference League</sub> | <img src="https://a.espncdn.com/i/teamlogos/soccer/500/443.png" width="20" height="20" alt="" /> Panathinaikos | 3-2 | ❌ | ❌ <sub>Panathinaikos</sub> |
 | Nov 26, 2026 | <img src="https://a.espncdn.com/i/teamlogos/soccer/500/597.png" width="20" height="20" alt="" /> Dinamo Zagreb vs <img src="https://a.espncdn.com/i/teamlogos/soccer/500/131.png" width="20" height="20" alt="" /> Bayer Leverkusen<br/><sub>UEFA Europa League</sub> | <img src="https://a.espncdn.com/i/teamlogos/soccer/500/131.png" width="20" height="20" alt="" /> Bayer Leverkusen | 0-2 | ✅ | ✅ <sub>Bayer Leverkusen</sub> |
-| Nov 26, 2026 | <img src="https://a.espncdn.com/i/teamlogos/soccer/500/331.png" width="20" height="20" alt="" /> Brighton & Hove Albion vs <img src="https://a.espncdn.com/i/teamlogos/soccer/500/8089.png" width="20" height="20" alt="" /> CSU Craiova<br/><sub>UEFA Conference League</sub> | <img src="https://a.espncdn.com/i/teamlogos/soccer/500/331.png" width="20" height="20" alt="" /> Brighton & Hove Albion | 4-0 | ✅ | ✅ <sub>Brighton & Hove Albion</sub> |
 
 </details>
 
-<p align="center">🤖 <b>Me vs the Model</b>: on the 124 games we both called, <b>me 84/124 (68%)</b> vs <b>the model 87/124 (70%)</b>.<br/>
-<sub>Across all 5180 of its decided picks the model is 2769/5180 (53%), Brier 0.573. <a href="https://c-sports-predictor.vercel.app">Every prediction it makes →</a></sub></p>
+<p align="center">🤖 <b>Me vs the Model</b>: on the 125 games we both called, <b>me 85/125 (68%)</b> vs <b>the model 88/125 (70%)</b>.<br/>
+<sub>Across all 5208 of its decided picks the model is 2787/5208 (54%), Brier 0.573. <a href="https://c-sports-predictor.vercel.app">Every prediction it makes →</a></sub></p>
 
 <sub>Picks lock at kickoff and are committed from my phone, so git history is the audit trail. Draw is a valid pick; knockout ties are settled by extra time and penalties. Cancelled matches are void. Times in Toronto. The model's picks come from [C-Sports-Predictor](https://github.com/AdrianShah/C-Sports-Predictor) and follow the same rules.</sub>
 <!-- PREDICTIONS:AUTO:END -->
