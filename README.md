@@ -137,9 +137,9 @@ Second Year **Computer Engineering** student at **York University** and a full-s
 <!-- COMMITS:AUTO:START -->
 <table>
 <tr><th>When</th><th>Repo</th><th>Commit</th><th>Message</th></tr>
-<tr><td>2026-11-28</td><td><a href="https://github.com/AdrianShah/Hivelane"><code>Hivelane</code></a></td><td><a href="https://github.com/AdrianShah/Hivelane/commit/71ae70ccec527d0d9b418842d6bb9ef105a2024f"><code>71ae70c</code></a></td><td>Ghost merge: ignore CRLF vs LF when merging; Windows-safe t…</td></tr>
-<tr><td>2026-11-27</td><td><a href="https://github.com/AdrianShah/Hivelane"><code>Hivelane</code></a></td><td><a href="https://github.com/AdrianShah/Hivelane/commit/f8057ac8bdc1c0ebb70d8dd8ab75422d2e678f7d"><code>f8057ac</code></a></td><td>Update pydantic requirement from &lt;3,&gt;=2.14.3 to &gt;=2.14.4,&lt;3…</td></tr>
-<tr><td>2026-11-27</td><td><a href="https://github.com/AdrianShah/Hivelane"><code>Hivelane</code></a></td><td><a href="https://github.com/AdrianShah/Hivelane/commit/93e1273c1ba9a129db22efe26ebb638ec37c27a1"><code>93e1273</code></a></td><td>Bump redis from 8.1.0 to 8.2.0 in /server in the relay grou…</td></tr>
+<tr><td>2026-11-28</td><td><a href="https://github.com/AdrianShah/Hivelane"><code>Hivelane</code></a></td><td><a href="https://github.com/AdrianShah/Hivelane/commit/858ed7b1a9bfd4d11e6bd0c6db82d8fa51035bb3"><code>858ed7b</code></a></td><td>Fix Windows paths in the shell golden tests and CodeQL find…</td></tr>
+<tr><td>2026-11-28</td><td><a href="https://github.com/AdrianShah/Hivelane"><code>Hivelane</code></a></td><td><a href="https://github.com/AdrianShah/Hivelane/commit/aed22179f7d7227885e607d44dfe564d78ce9ef7"><code>aed2217</code></a></td><td>Merge pull request #132 from AdrianShah/feat/shell-edits  C…</td></tr>
+<tr><td>2026-11-28</td><td><a href="https://github.com/AdrianShah/Hivelane"><code>Hivelane</code></a></td><td><a href="https://github.com/AdrianShah/Hivelane/commit/782ce3c32bc4f6d1c07a90179f553d8d72262bbf"><code>782ce3c</code></a></td><td>Build the expected rooted shell target on the command's dri…</td></tr>
 </table>
 <!-- COMMITS:AUTO:END -->
 
