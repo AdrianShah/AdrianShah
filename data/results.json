@@ -2103,5 +2103,17 @@
     "winner": "AC Milan",
     "score": "0-1",
     "finishedAt": "2026-12-01T05:59:16.816Z"
+  },
+  "espn:soccer:all:401912257": {
+    "sport": "soccer",
+    "competition": "Coppa Italia",
+    "a": "Internazionale",
+    "b": "Genoa",
+    "scheduledAt": "2026-12-01T20:00:00.000Z",
+    "aLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/110.png",
+    "bLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3263.png",
+    "winner": "Internazionale",
+    "score": "1-0",
+    "finishedAt": "2026-12-02T03:20:40.012Z"
   }
 }
