@@ -153,7 +153,7 @@ Second Year **Computer Engineering** student at **York University** and a full-s
 My calls on upcoming matches, made on my phone and stored in [`data/picks.json`](./data/picks.json).
 
 <!-- PREDICTIONS:AUTO:START -->
-<table align="center"><tr><td align="center" width="38%"><img src="https://a.espncdn.com/i/teamlogos/soccer/500/349.png" width="56" height="56" alt="" /><br/><b>AFC Bournemouth</b></td><td align="center" width="24%">vs<br/><sub>English Premier League<br/>0-0</sub></td><td align="center" width="38%"><img src="https://a.espncdn.com/i/teamlogos/soccer/500/331.png" width="56" height="56" alt="" /><br/><b>Brighton & Hove Albion</b></td></tr><tr><td colspan="3" align="center">Latest result: ❌ picked <b>Brighton & Hove Albion</b></td></tr></table>
+<table align="center"><tr><td align="center" width="38%"><img src="https://a.espncdn.com/i/teamlogos/soccer/500/367.png" width="56" height="56" alt="" /><br/><b>Tottenham Hotspur</b></td><td align="center" width="24%">vs<br/><sub>English Premier League<br/>Today 3:00 PM EST</sub></td><td align="center" width="38%"><img src="https://a.espncdn.com/i/teamlogos/soccer/500/370.png" width="56" height="56" alt="" /><br/><b>Fulham</b></td></tr><tr><td colspan="3" align="center">🎯 <b>My pick: Fulham</b></td></tr></table>
 
 <p align="center"><b>Record: 128/188 (68%)</b> · Basketball: 11/13 (85%) · NBA: 2/3 (67%) · NHL: 1/2 (50%) · Soccer: 114/170 (67%)</p>
 
