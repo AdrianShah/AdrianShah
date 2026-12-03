@@ -157,6 +157,11 @@ My calls on upcoming matches, made on my phone and stored in [`data/picks.json`]
 
 <p align="center"><b>Record: 128/188 (68%)</b> · Basketball: 11/13 (85%) · NBA: 2/3 (67%) · NHL: 1/2 (50%) · Soccer: 114/170 (67%)</p>
 
+| When | Match | Competition | My pick | Model |
+|---|---|---|---|---|
+| Dec 3, 2026 | <img src="https://a.espncdn.com/i/teamlogos/soccer/500/367.png" width="20" height="20" alt="" /> Tottenham Hotspur vs <img src="https://a.espncdn.com/i/teamlogos/soccer/500/370.png" width="20" height="20" alt="" /> Fulham | English Premier League | <img src="https://a.espncdn.com/i/teamlogos/soccer/500/370.png" width="20" height="20" alt="" /> Fulham | <img src="https://a.espncdn.com/i/teamlogos/soccer/500/367.png" width="20" height="20" alt="" /> Tottenham Hotspur <sub>49%</sub> |
+| Dec 3, 2026 | <img src="https://a.espncdn.com/i/teamlogos/soccer/500/111.png" width="20" height="20" alt="" /> Juventus vs <img src="https://a.espncdn.com/i/teamlogos/soccer/500/3997.png" width="20" height="20" alt="" /> Sassuolo | Coppa Italia | <img src="https://a.espncdn.com/i/teamlogos/soccer/500/111.png" width="20" height="20" alt="" /> Juventus | <img src="https://a.espncdn.com/i/teamlogos/soccer/500/111.png" width="20" height="20" alt="" /> Juventus <sub>74%</sub> |
+
 <details><summary>Recent results</summary>
 
 | Date | Match | Pick | Result | Me | Model |
