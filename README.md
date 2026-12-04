@@ -153,7 +153,7 @@ Second Year **Computer Engineering** student at **York University** and a full-s
 My calls on upcoming matches, made on my phone and stored in [`data/picks.json`](./data/picks.json).
 
 <!-- PREDICTIONS:AUTO:START -->
-<table align="center"><tr><td align="center" width="38%"><img src="https://a.espncdn.com/i/teamlogos/soccer/500/111.png" width="56" height="56" alt="" /><br/><b>Juventus</b></td><td align="center" width="24%">vs<br/><sub>Coppa Italia<br/>2-1</sub></td><td align="center" width="38%"><img src="https://a.espncdn.com/i/teamlogos/soccer/500/3997.png" width="56" height="56" alt="" /><br/><b>Sassuolo</b></td></tr><tr><td colspan="3" align="center">Latest result: ✅ picked <b>Juventus</b></td></tr></table>
+<table align="center"><tr><td align="center" width="38%"><img src="https://media.api-sports.io/basketball/teams/1542.png" width="56" height="56" alt="" /><br/><b>Olympiacos</b></td><td align="center" width="24%">vs<br/><sub>Euroleague<br/>Today 2:15 PM EST</sub></td><td align="center" width="38%"><img src="https://media.api-sports.io/basketball/teams/26.png" width="56" height="56" alt="" /><br/><b>Lyon-Villeurbanne</b></td></tr><tr><td colspan="3" align="center">🎯 <b>My pick: Olympiacos</b></td></tr></table>
 
 <p align="center"><b>Record: 129/190 (68%)</b> · Basketball: 11/13 (85%) · NBA: 2/3 (67%) · NHL: 1/2 (50%) · Soccer: 115/172 (67%)</p>
 
