@@ -2259,5 +2259,41 @@
     "winner": "Juventus",
     "score": "2-1",
     "finishedAt": "2026-12-04T04:42:15.061Z"
+  },
+  "apib:508729": {
+    "sport": "basketball",
+    "competition": "Euroleague",
+    "a": "Olympiacos",
+    "b": "Lyon-Villeurbanne",
+    "scheduledAt": "2026-12-04T19:15:00.000Z",
+    "aLogo": "https://media.api-sports.io/basketball/teams/1542.png",
+    "bLogo": "https://media.api-sports.io/basketball/teams/26.png",
+    "winner": "Olympiacos",
+    "score": "97-81",
+    "finishedAt": "2026-12-04T22:40:41.077Z"
+  },
+  "espn:soccer:all:401880116": {
+    "sport": "soccer",
+    "competition": "English League Championship",
+    "a": "Sheffield United",
+    "b": "West Ham United",
+    "scheduledAt": "2026-12-04T20:00:00.000Z",
+    "aLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/398.png",
+    "bLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/371.png",
+    "winner": "draw",
+    "score": "1-1",
+    "finishedAt": "2026-12-04T22:40:41.146Z"
+  },
+  "espn:soccer:all:401884718": {
+    "sport": "soccer",
+    "competition": "German Bundesliga",
+    "a": "Bayern Munich",
+    "b": "SC Paderborn 07",
+    "scheduledAt": "2026-12-04T19:30:00.000Z",
+    "aLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/132.png",
+    "bLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3307.png",
+    "winner": "Bayern Munich",
+    "score": "1-0",
+    "finishedAt": "2026-12-04T22:40:41.205Z"
   }
 }
