@@ -2235,5 +2235,29 @@
     "winner": "Cremonese",
     "score": "0-2",
     "finishedAt": "2026-12-03T02:55:41.556Z"
+  },
+  "espn:soccer:all:401878749": {
+    "sport": "soccer",
+    "competition": "English Premier League",
+    "a": "Tottenham Hotspur",
+    "b": "Fulham",
+    "scheduledAt": "2026-12-03T20:00:00.000Z",
+    "aLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
+    "bLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/370.png",
+    "winner": "draw",
+    "score": "1-1",
+    "finishedAt": "2026-12-04T04:42:14.845Z"
+  },
+  "espn:soccer:all:401912261": {
+    "sport": "soccer",
+    "competition": "Coppa Italia",
+    "a": "Juventus",
+    "b": "Sassuolo",
+    "scheduledAt": "2026-12-03T20:00:00.000Z",
+    "aLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/111.png",
+    "bLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/3997.png",
+    "winner": "Juventus",
+    "score": "2-1",
+    "finishedAt": "2026-12-04T04:42:15.061Z"
   }
 }
