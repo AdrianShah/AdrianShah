@@ -1,65 +1,18 @@
 {
-  "manualEvents" : [
-    {
-      "b" : "Greece",
-      "score" : "0-1",
-      "sport" : "soccer",
-      "scheduledAt" : "2026-09-27T18:45:00Z",
-      "a" : "Germany",
-      "status" : "finished",
-      "competition" : "UEFA Nations League",
-      "winner" : "Greece",
-      "id" : "manual:88bc32d7-5d1e-4c1a-ac68-cf51d0b73be7"
-    },
-    {
-      "b" : "PAOK",
-      "score" : "101-96",
-      "sport" : "nba",
-      "scheduledAt" : "2026-09-27T17:00:00Z",
-      "a" : "Olympiacos",
-      "status" : "finished",
-      "competition" : "Greek Basketball Super Cup",
-      "winner" : "Olympiacos",
-      "id" : "manual:752abf9a-9055-4fbc-b8d6-265f68e8eefe"
-    }
-  ],
-  "favoriteTeams" : [
-    {
-      "badge" : "https://r2.thesportsdb.com/images/media/team/badge/4s5lug1676581220.png",
-      "name" : "Olympiacos BC",
-      "tsdbId" : "135635",
-      "sport" : "basketball",
-      "league" : "Greek Basket League"
-    },
-    {
-      "badge" : "https://r2.thesportsdb.com/images/media/team/badge/pbf4ul1782638263.png",
-      "name" : "Chelsea",
-      "tsdbId" : "133610",
-      "sport" : "soccer",
-      "league" : "English Premier League"
-    },
-    {
-      "badge" : "https://r2.thesportsdb.com/images/media/team/badge/xckasq1721291508.png",
-      "name" : "Olympiacos",
-      "tsdbId" : "133754",
-      "sport" : "soccer",
-      "league" : "Greek Super League 1"
-    }
-  ],
   "picks" : [
     {
-      "pick" : "Morocco",
       "eventId" : "wc26:01",
+      "pick" : "Morocco",
       "legacy" : true
     },
     {
-      "pick" : "France",
       "eventId" : "wc26:02",
+      "pick" : "France",
       "legacy" : true
     },
     {
-      "pick" : "Brazil",
       "eventId" : "wc26:03",
+      "pick" : "Brazil",
       "legacy" : true
     },
     {
@@ -73,51 +26,51 @@
       "legacy" : true
     },
     {
-      "legacy" : true,
       "eventId" : "wc26:06",
-      "pick" : "Belgium"
+      "pick" : "Belgium",
+      "legacy" : true
     },
     {
-      "legacy" : true,
       "eventId" : "wc26:07",
-      "pick" : "Argentina"
+      "pick" : "Argentina",
+      "legacy" : true
     },
     {
-      "legacy" : true,
       "eventId" : "wc26:08",
-      "pick" : "Colombia"
+      "pick" : "Colombia",
+      "legacy" : true
     },
     {
-      "legacy" : true,
       "eventId" : "wc26:09",
-      "pick" : "France"
+      "pick" : "France",
+      "legacy" : true
     },
     {
       "eventId" : "wc26:10",
-      "legacy" : true,
-      "pick" : "Spain"
+      "pick" : "Spain",
+      "legacy" : true
     },
     {
       "eventId" : "wc26:11",
-      "legacy" : true,
-      "pick" : "Norway"
+      "pick" : "Norway",
+      "legacy" : true
     },
     {
-      "eventId" : "wc26:12",
       "void" : "result never recorded",
-      "legacy" : true,
-      "pick" : "Argentina"
+      "eventId" : "wc26:12",
+      "pick" : "Argentina",
+      "legacy" : true
     },
     {
       "eventId" : "wc26:13",
-      "legacy" : true,
-      "pick" : "France"
+      "pick" : "France",
+      "legacy" : true
     },
     {
+      "void" : "result never recorded",
       "eventId" : "wc26:14",
-      "legacy" : true,
       "pick" : "England",
-      "void" : "result never recorded"
+      "legacy" : true
     },
     {
       "eventId" : "manual:88bc32d7-5d1e-4c1a-ac68-cf51d0b73be7",
@@ -135,23 +88,23 @@
       "lockedAt" : "2026-09-27T14:47:59Z"
     },
     {
-      "pick" : "Chelsea",
       "eventId" : "espn:soccer:all:401902901",
+      "pick" : "Chelsea",
       "lockedAt" : "2026-09-27T14:48:15Z"
     },
     {
-      "pick" : "France",
       "eventId" : "espn:soccer:all:401861081",
+      "pick" : "France",
       "lockedAt" : "2026-09-27T14:48:42Z"
     },
     {
-      "pick" : "Toronto Maple Leafs",
       "eventId" : "espn:hockey:nhl:401891827",
+      "pick" : "Toronto Maple Leafs",
       "lockedAt" : "2026-09-27T14:50:51Z"
     },
     {
-      "pick" : "Cyprus",
       "eventId" : "espn:soccer:all:401861082",
+      "pick" : "Cyprus",
       "lockedAt" : "2026-09-28T12:44:18Z"
     },
     {
@@ -225,9 +178,9 @@
       "lockedAt" : "2026-10-01T02:22:57Z"
     },
     {
+      "void" : "postponed",
       "eventId" : "espn:soccer:all:401927453",
       "pick" : "Real Betis",
-      "void" : "postponed",
       "lockedAt" : "2026-10-01T02:23:09Z"
     },
     {
@@ -336,684 +289,736 @@
       "lockedAt" : "2026-10-16T14:21:27Z"
     },
     {
-      "pick" : "Barcelona",
       "eventId" : "espn:soccer:all:401882846",
+      "pick" : "Barcelona",
       "lockedAt" : "2026-10-16T14:21:32Z"
     },
     {
-      "pick" : "Atlético Madrid",
       "eventId" : "espn:soccer:all:401882843",
+      "pick" : "Atlético Madrid",
       "lockedAt" : "2026-10-16T14:22:05Z"
     },
     {
-      "pick" : "Liverpool",
       "eventId" : "espn:soccer:all:401879262",
+      "pick" : "Liverpool",
       "lockedAt" : "2026-10-16T14:22:09Z"
     },
     {
-      "pick" : "Newcastle United",
       "eventId" : "espn:soccer:all:401879258",
+      "pick" : "Newcastle United",
       "lockedAt" : "2026-10-16T14:22:12Z"
     },
     {
-      "pick" : "draw",
       "eventId" : "espn:soccer:all:401878770",
+      "pick" : "draw",
       "lockedAt" : "2026-10-16T14:22:13Z"
     },
     {
-      "pick" : "Olympiacos",
       "eventId" : "espn:soccer:all:401896745",
+      "pick" : "Olympiacos",
       "lockedAt" : "2026-10-18T00:35:44Z"
     },
     {
-      "pick" : "Arsenal",
       "eventId" : "espn:soccer:all:401878769",
+      "pick" : "Arsenal",
       "lockedAt" : "2026-10-18T00:36:10Z"
     },
     {
-      "pick" : "Brighton & Hove Albion",
       "eventId" : "espn:soccer:all:401879261",
+      "pick" : "Brighton & Hove Albion",
       "lockedAt" : "2026-10-18T00:36:19Z"
     },
     {
-      "pick" : "AFC Bournemouth",
       "eventId" : "espn:soccer:all:401879263",
+      "pick" : "AFC Bournemouth",
       "lockedAt" : "2026-10-18T00:36:31Z"
     },
     {
-      "pick" : "Real Madrid",
       "eventId" : "espn:soccer:all:401882839",
+      "pick" : "Real Madrid",
       "lockedAt" : "2026-10-18T00:37:21Z"
     },
     {
-      "pick" : "Panathinaikos",
       "eventId" : "espn:soccer:all:401896746",
+      "pick" : "Panathinaikos",
       "lockedAt" : "2026-10-18T00:37:25Z"
     },
     {
-      "pick" : "AC Milan",
       "eventId" : "espn:soccer:all:401874978",
+      "pick" : "AC Milan",
       "lockedAt" : "2026-10-18T00:37:30Z"
     },
     {
-      "pick" : "Tottenham Hotspur",
       "eventId" : "espn:soccer:all:401879257",
+      "pick" : "Tottenham Hotspur",
       "lockedAt" : "2026-10-19T13:39:55Z"
     },
     {
-      "pick" : "Manchester City",
       "eventId" : "espn:soccer:all:401915401",
+      "pick" : "Manchester City",
       "lockedAt" : "2026-10-19T13:40:07Z"
     },
     {
-      "pick" : "Atlético Madrid",
       "eventId" : "espn:soccer:all:401915392",
+      "pick" : "Atlético Madrid",
       "lockedAt" : "2026-10-19T13:40:12Z"
     },
     {
-      "pick" : "Liverpool",
       "eventId" : "espn:soccer:all:401915397",
+      "pick" : "Liverpool",
       "lockedAt" : "2026-10-19T13:40:14Z"
     },
     {
-      "pick" : "AS Roma",
       "eventId" : "espn:soccer:all:401915402",
+      "pick" : "AS Roma",
       "lockedAt" : "2026-10-19T13:40:17Z"
     },
     {
-      "pick" : "Borussia Dortmund",
       "eventId" : "espn:soccer:all:401915404",
+      "pick" : "Borussia Dortmund",
       "lockedAt" : "2026-10-19T13:40:29Z"
     },
     {
-      "pick" : "Barcelona",
       "eventId" : "espn:soccer:all:401915399",
+      "pick" : "Barcelona",
       "lockedAt" : "2026-10-19T13:40:41Z"
     },
     {
-      "pick" : "Boston Celtics",
       "eventId" : "espn:basketball:nba:401909088",
+      "pick" : "Boston Celtics",
       "lockedAt" : "2026-10-19T13:41:01Z"
     },
     {
-      "pick" : "Real Madrid",
       "eventId" : "espn:soccer:all:401915313",
+      "pick" : "Real Madrid",
       "lockedAt" : "2026-10-21T01:57:51Z"
     },
     {
-      "pick" : "Real Betis",
       "eventId" : "espn:soccer:all:401915389",
+      "pick" : "Real Betis",
       "lockedAt" : "2026-10-21T01:57:56Z"
     },
     {
-      "pick" : "Aston Villa",
       "eventId" : "espn:soccer:all:401915394",
+      "pick" : "Aston Villa",
       "lockedAt" : "2026-10-21T01:57:59Z"
     },
     {
-      "pick" : "Sporting CP",
       "eventId" : "espn:soccer:all:401915391",
+      "pick" : "Sporting CP",
       "lockedAt" : "2026-10-21T01:58:02Z"
     },
     {
-      "pick" : "Lille",
       "eventId" : "espn:soccer:all:401915396",
+      "pick" : "Lille",
       "lockedAt" : "2026-10-21T01:58:07Z"
     },
     {
-      "pick" : "AEK Larnaca",
       "eventId" : "apib:522365",
+      "pick" : "AEK Larnaca",
       "lockedAt" : "2026-10-21T01:59:07Z"
     },
     {
-      "pick" : "Olympiacos",
       "eventId" : "espn:soccer:all:401915554",
+      "pick" : "Olympiacos",
       "lockedAt" : "2026-10-22T11:58:35Z"
     },
     {
-      "pick" : "Panathinaikos",
       "eventId" : "espn:soccer:all:401915846",
+      "pick" : "Panathinaikos",
       "lockedAt" : "2026-10-22T11:58:38Z"
     },
     {
-      "pick" : "Brighton & Hove Albion",
       "eventId" : "espn:soccer:all:401915842",
+      "pick" : "Brighton & Hove Albion",
       "lockedAt" : "2026-10-22T11:58:45Z"
     },
     {
-      "pick" : "Bayer Leverkusen",
       "eventId" : "espn:soccer:all:401915559",
+      "pick" : "Bayer Leverkusen",
       "lockedAt" : "2026-10-22T11:59:03Z"
     },
     {
-      "pick" : "Sunderland",
       "eventId" : "espn:soccer:all:401915546",
+      "pick" : "Sunderland",
       "lockedAt" : "2026-10-22T11:59:16Z"
     },
     {
-      "pick" : "RB Salzburg",
       "eventId" : "espn:soccer:all:401915541",
+      "pick" : "RB Salzburg",
       "lockedAt" : "2026-10-22T11:59:29Z"
     },
     {
-      "pick" : "Toronto Maple Leafs",
       "eventId" : "espn:hockey:nhl:401892553",
+      "pick" : "Toronto Maple Leafs",
       "lockedAt" : "2026-10-22T11:59:35Z"
     },
     {
-      "pick" : "Barcelona",
       "eventId" : "apib:508647",
+      "pick" : "Barcelona",
       "lockedAt" : "2026-10-22T11:59:50Z"
     },
     {
-      "pick" : "Panathinaikos",
       "eventId" : "apib:508645",
+      "pick" : "Panathinaikos",
       "lockedAt" : "2026-10-22T12:00:02Z"
     },
     {
-      "pick" : "Chelsea",
       "eventId" : "espn:soccer:all:401878767",
+      "pick" : "Chelsea",
       "lockedAt" : "2026-10-23T18:36:18Z"
     },
     {
-      "pick" : "RB Leipzig",
       "eventId" : "espn:soccer:all:401884762",
+      "pick" : "RB Leipzig",
       "lockedAt" : "2026-10-23T18:36:33Z"
     },
     {
-      "pick" : "Atlético Madrid",
       "eventId" : "espn:soccer:all:401882834",
+      "pick" : "Atlético Madrid",
       "lockedAt" : "2026-10-23T18:36:46Z"
     },
     {
-      "pick" : "Manchester City",
       "eventId" : "espn:soccer:all:401879256",
+      "pick" : "Manchester City",
       "lockedAt" : "2026-10-23T18:36:48Z"
     },
     {
-      "pick" : "Fulham",
       "eventId" : "espn:soccer:all:401879255",
+      "pick" : "Fulham",
       "lockedAt" : "2026-10-23T18:37:08Z"
     },
     {
-      "pick" : "Paris Saint-Germain",
       "eventId" : "espn:soccer:all:401876422",
+      "pick" : "Paris Saint-Germain",
       "lockedAt" : "2026-10-25T21:42:41Z"
     },
     {
-      "pick" : "Arsenal",
       "eventId" : "espn:soccer:all:401921835",
+      "pick" : "Arsenal",
       "lockedAt" : "2026-10-26T16:15:32Z"
     },
     {
-      "pick" : "Borussia Dortmund",
       "eventId" : "espn:soccer:all:401917030",
+      "pick" : "Borussia Dortmund",
       "lockedAt" : "2026-10-26T16:15:51Z"
     },
     {
-      "pick" : "RB Leipzig",
       "eventId" : "espn:soccer:all:401917027",
+      "pick" : "RB Leipzig",
       "lockedAt" : "2026-10-26T16:15:57Z"
     },
     {
-      "pick" : "Mainz",
       "eventId" : "espn:soccer:all:401917029",
+      "pick" : "Mainz",
       "lockedAt" : "2026-10-26T16:15:58Z"
     },
     {
-      "pick" : "Olympiacos",
       "eventId" : "tsdb:2593120",
+      "pick" : "Olympiacos",
       "lockedAt" : "2026-10-26T16:16:17Z"
     },
     {
-      "pick" : "Olympiacos BC",
       "eventId" : "tsdb:2565523",
+      "pick" : "Olympiacos BC",
       "lockedAt" : "2026-10-26T16:16:19Z"
     },
     {
-      "pick" : "Bayern Munich",
       "eventId" : "espn:soccer:all:401917035",
+      "pick" : "Bayern Munich",
       "lockedAt" : "2026-10-26T16:16:32Z"
     },
     {
-      "pick" : "Manchester City",
       "eventId" : "espn:soccer:all:401921834",
+      "pick" : "Manchester City",
       "lockedAt" : "2026-10-26T16:16:37Z"
     },
     {
-      "pick" : "Aston Villa",
       "eventId" : "espn:soccer:all:401921840",
+      "pick" : "Aston Villa",
       "lockedAt" : "2026-10-26T16:16:44Z"
     },
     {
-      "pick" : "Internazionale",
       "eventId" : "espn:soccer:all:401874773",
+      "pick" : "Internazionale",
       "lockedAt" : "2026-10-26T16:17:02Z"
     },
     {
-      "pick" : "Napoli",
       "eventId" : "espn:soccer:all:401874799",
+      "pick" : "Napoli",
       "lockedAt" : "2026-10-26T16:17:10Z"
     },
     {
-      "pick" : "AC Milan",
       "eventId" : "espn:soccer:all:401874993",
+      "pick" : "AC Milan",
       "lockedAt" : "2026-10-26T16:17:11Z"
     },
     {
-      "pick" : "Eintracht Frankfurt",
       "eventId" : "espn:soccer:all:401916920",
+      "pick" : "Eintracht Frankfurt",
       "lockedAt" : "2026-10-27T16:13:57Z"
     },
     {
-      "pick" : "Chelsea",
       "eventId" : "espn:soccer:all:401921842",
+      "pick" : "Chelsea",
       "lockedAt" : "2026-10-28T18:11:29Z"
     },
     {
-      "pick" : "Bayer Leverkusen",
       "eventId" : "espn:soccer:all:401917033",
+      "pick" : "Bayer Leverkusen",
       "lockedAt" : "2026-10-28T18:11:33Z"
     },
     {
-      "pick" : "Toronto Raptors",
       "eventId" : "espn:basketball:nba:401909885",
+      "pick" : "Toronto Raptors",
       "lockedAt" : "2026-10-28T18:11:39Z"
     },
     {
-      "pick" : "Manchester City",
       "eventId" : "espn:soccer:all:401879245",
+      "pick" : "Manchester City",
       "lockedAt" : "2026-10-29T21:43:25Z"
     },
     {
-      "pick" : "Chelsea",
       "eventId" : "espn:soccer:all:401879248",
+      "pick" : "Chelsea",
       "lockedAt" : "2026-10-29T21:43:29Z"
     },
     {
-      "pick" : "Olympiacos",
       "eventId" : "espn:soccer:all:401896738",
+      "pick" : "Olympiacos",
       "lockedAt" : "2026-10-29T21:43:31Z"
     },
     {
-      "pick" : "Ipswich Town",
       "eventId" : "espn:soccer:all:401878763",
+      "pick" : "Ipswich Town",
       "lockedAt" : "2026-10-29T21:43:33Z"
     },
     {
-      "pick" : "Aston Villa",
       "eventId" : "espn:soccer:all:401879250",
+      "pick" : "Aston Villa",
       "lockedAt" : "2026-10-29T21:43:38Z"
     },
     {
-      "pick" : "AFC Bournemouth",
       "eventId" : "espn:soccer:all:401879251",
+      "pick" : "AFC Bournemouth",
       "lockedAt" : "2026-10-29T21:43:40Z"
     },
     {
-      "pick" : "RB Leipzig",
       "eventId" : "espn:soccer:all:401884747",
+      "pick" : "RB Leipzig",
       "lockedAt" : "2026-10-29T21:43:55Z"
     },
     {
-      "pick" : "Bayer Leverkusen",
       "eventId" : "espn:soccer:all:401884753",
+      "pick" : "Bayer Leverkusen",
       "lockedAt" : "2026-10-29T21:44:01Z"
     },
     {
-      "pick" : "Bayern Munich",
       "eventId" : "espn:soccer:all:401884754",
+      "pick" : "Bayern Munich",
       "lockedAt" : "2026-10-29T21:44:04Z"
     },
     {
-      "pick" : "Lyon",
       "eventId" : "espn:soccer:all:401876418",
+      "pick" : "Lyon",
       "lockedAt" : "2026-10-29T21:44:11Z"
     },
     {
-      "pick" : "Barcelona",
       "eventId" : "espn:soccer:all:401882822",
+      "pick" : "Barcelona",
       "lockedAt" : "2026-10-29T21:44:15Z"
     },
     {
-      "pick" : "AS Roma",
       "eventId" : "espn:soccer:all:401874990",
+      "pick" : "AS Roma",
       "lockedAt" : "2026-10-29T21:44:26Z"
     },
     {
-      "pick" : "Olympiacos",
       "eventId" : "tsdb:2594828",
+      "pick" : "Olympiacos",
       "lockedAt" : "2026-11-04T00:21:35Z"
     },
     {
-      "pick" : "Real Madrid",
       "eventId" : "espn:soccer:all:401915383",
+      "pick" : "Real Madrid",
       "lockedAt" : "2026-11-04T00:21:50Z"
     },
     {
-      "pick" : "Liverpool",
       "eventId" : "espn:soccer:all:401915382",
+      "pick" : "Liverpool",
       "lockedAt" : "2026-11-04T00:21:57Z"
     },
     {
-      "pick" : "Manchester City",
       "eventId" : "espn:soccer:all:401915306",
+      "pick" : "Manchester City",
       "lockedAt" : "2026-11-04T00:22:09Z"
     },
     {
-      "pick" : "Arsenal",
       "eventId" : "espn:soccer:all:401915381",
+      "pick" : "Arsenal",
       "lockedAt" : "2026-11-04T00:22:13Z"
     },
     {
-      "pick" : "Everton",
       "eventId" : "espn:soccer:all:401879242",
+      "pick" : "Everton",
       "lockedAt" : "2026-11-05T22:22:09Z"
     },
     {
-      "pick" : "Olympiacos",
       "eventId" : "apib:508679",
+      "pick" : "Olympiacos",
       "lockedAt" : "2026-11-05T22:22:22Z"
     },
     {
-      "pick" : "Manchester City",
       "eventId" : "espn:soccer:all:401878757",
+      "pick" : "Manchester City",
       "lockedAt" : "2026-11-07T15:02:07Z"
     },
     {
-      "pick" : "Real Madrid",
       "eventId" : "espn:soccer:all:401882808",
+      "pick" : "Real Madrid",
       "lockedAt" : "2026-11-07T15:02:12Z"
     },
     {
-      "pick" : "Paris Saint-Germain",
       "eventId" : "espn:soccer:all:401876407",
+      "pick" : "Paris Saint-Germain",
       "lockedAt" : "2026-11-07T15:02:15Z"
     },
     {
-      "pick" : "AS Roma",
       "eventId" : "espn:soccer:all:401874803",
+      "pick" : "AS Roma",
       "lockedAt" : "2026-11-07T15:02:21Z"
     },
     {
-      "pick" : "Olympiacos",
       "eventId" : "espn:soccer:all:401896730",
+      "pick" : "Olympiacos",
       "lockedAt" : "2026-11-08T15:19:30Z"
     },
     {
-      "pick" : "Panathinaikos",
       "eventId" : "espn:soccer:all:401896811",
+      "pick" : "Panathinaikos",
       "lockedAt" : "2026-11-08T15:19:56Z"
     },
     {
-      "pick" : "Leicester City",
       "eventId" : "espn:soccer:all:401906332",
+      "pick" : "Leicester City",
       "lockedAt" : "2026-11-10T15:14:21Z"
     },
     {
-      "pick" : "PAOK",
       "eventId" : "apib:503561",
+      "pick" : "PAOK",
       "lockedAt" : "2026-11-10T15:14:28Z"
     },
     {
-      "pick" : "Spain",
       "eventId" : "espn:soccer:all:401861148",
+      "pick" : "Spain",
       "lockedAt" : "2026-11-12T15:16:07Z"
     },
     {
-      "pick" : "Belgium",
       "eventId" : "espn:soccer:all:401861145",
+      "pick" : "Belgium",
       "lockedAt" : "2026-11-12T15:16:36Z"
     },
     {
-      "pick" : "France",
       "eventId" : "espn:soccer:all:401861151",
+      "pick" : "France",
       "lockedAt" : "2026-11-12T15:16:43Z"
     },
     {
-      "pick" : "England",
       "eventId" : "espn:soccer:all:401861150",
+      "pick" : "England",
       "lockedAt" : "2026-11-12T15:16:44Z"
     },
     {
-      "pick" : "Finland",
       "eventId" : "espn:soccer:all:401861147",
+      "pick" : "Finland",
       "lockedAt" : "2026-11-12T15:16:48Z"
     },
     {
-      "pick" : "Cyprus",
       "eventId" : "espn:soccer:all:401861146",
+      "pick" : "Cyprus",
       "lockedAt" : "2026-11-12T15:16:53Z"
     },
     {
-      "pick" : "Germany",
       "eventId" : "espn:soccer:all:401861158",
+      "pick" : "Germany",
       "lockedAt" : "2026-11-13T17:29:50Z"
     },
     {
-      "pick" : "Scotland",
       "eventId" : "espn:soccer:all:401861161",
+      "pick" : "Scotland",
       "lockedAt" : "2026-11-13T17:30:02Z"
     },
     {
-      "pick" : "Colombia",
       "eventId" : "espn:soccer:all:401921325",
+      "pick" : "Colombia",
       "lockedAt" : "2026-11-13T17:30:12Z"
     },
     {
-      "pick" : "Canada",
       "eventId" : "espn:soccer:all:401929711",
+      "pick" : "Canada",
       "lockedAt" : "2026-11-13T17:30:18Z"
     },
     {
-      "pick" : "draw",
       "eventId" : "espn:soccer:all:401861176",
+      "pick" : "draw",
       "lockedAt" : "2026-11-15T18:54:57Z"
     },
     {
-      "pick" : "France",
       "eventId" : "espn:soccer:all:401861177",
+      "pick" : "France",
       "lockedAt" : "2026-11-15T18:55:03Z"
     },
     {
-      "pick" : "Spain",
       "eventId" : "espn:soccer:all:401861175",
+      "pick" : "Spain",
       "lockedAt" : "2026-11-15T18:55:07Z"
     },
     {
-      "pick" : "Croatia",
       "eventId" : "espn:soccer:all:401861178",
+      "pick" : "Croatia",
       "lockedAt" : "2026-11-15T18:55:08Z"
     },
     {
-      "pick" : "Olympiacos",
       "eventId" : "espn:soccer:all:401896809",
+      "pick" : "Olympiacos",
       "lockedAt" : "2026-11-21T22:16:22Z"
     },
     {
-      "pick" : "Olympiacos",
       "eventId" : "apib:521971",
+      "pick" : "Olympiacos",
       "lockedAt" : "2026-11-21T22:16:23Z"
     },
     {
-      "pick" : "AC Milan",
       "eventId" : "espn:soccer:all:401874989",
+      "pick" : "AC Milan",
       "lockedAt" : "2026-11-21T22:16:31Z"
     },
     {
-      "pick" : "Panathinaikos",
       "eventId" : "espn:soccer:all:401896726",
+      "pick" : "Panathinaikos",
       "lockedAt" : "2026-11-21T22:16:35Z"
     },
     {
-      "pick" : "Barcelona",
       "eventId" : "espn:soccer:all:401882804",
+      "pick" : "Barcelona",
       "lockedAt" : "2026-11-21T22:16:41Z"
     },
     {
-      "pick" : "Atlético Madrid",
       "eventId" : "espn:soccer:all:401882803",
+      "pick" : "Atlético Madrid",
       "lockedAt" : "2026-11-22T14:18:41Z"
     },
     {
-      "pick" : "Real Madrid",
       "eventId" : "espn:soccer:all:401915298",
+      "pick" : "Real Madrid",
       "lockedAt" : "2026-11-23T22:47:22Z"
     },
     {
-      "pick" : "Como",
       "eventId" : "espn:soccer:all:401915296",
+      "pick" : "Como",
       "lockedAt" : "2026-11-24T16:17:39Z"
     },
     {
-      "pick" : "Aston Villa",
       "eventId" : "espn:soccer:all:401915300",
+      "pick" : "Aston Villa",
       "lockedAt" : "2026-11-24T16:17:40Z"
     },
     {
-      "pick" : "RB Leipzig",
       "eventId" : "espn:soccer:all:401915299",
+      "pick" : "RB Leipzig",
       "lockedAt" : "2026-11-24T16:17:43Z"
     },
     {
-      "lockedAt" : "2026-11-24T16:17:44Z",
       "eventId" : "espn:soccer:all:401915295",
-      "pick" : "Arsenal"
+      "pick" : "Arsenal",
+      "lockedAt" : "2026-11-24T16:17:44Z"
     },
     {
-      "lockedAt" : "2026-11-24T16:17:52Z",
       "eventId" : "espn:soccer:all:401880141",
-      "pick" : "Wolverhampton Wanderers"
+      "pick" : "Wolverhampton Wanderers",
+      "lockedAt" : "2026-11-24T16:17:52Z"
     },
     {
-      "lockedAt" : "2026-11-24T16:18:03Z",
       "eventId" : "apib:508719",
-      "pick" : "Olympiacos"
+      "pick" : "Olympiacos",
+      "lockedAt" : "2026-11-24T16:18:03Z"
     },
     {
-      "lockedAt" : "2026-11-26T04:24:46Z",
       "eventId" : "espn:soccer:all:401915521",
-      "pick" : "AC Milan"
+      "pick" : "AC Milan",
+      "lockedAt" : "2026-11-26T04:24:46Z"
     },
     {
-      "lockedAt" : "2026-11-26T04:24:48Z",
       "eventId" : "espn:soccer:all:401915814",
-      "pick" : "Brighton & Hove Albion"
+      "pick" : "Brighton & Hove Albion",
+      "lockedAt" : "2026-11-26T04:24:48Z"
     },
     {
-      "lockedAt" : "2026-11-26T04:24:54Z",
       "eventId" : "espn:soccer:all:401915807",
-      "pick" : "Panathinaikos"
+      "pick" : "Panathinaikos",
+      "lockedAt" : "2026-11-26T04:24:54Z"
     },
     {
-      "lockedAt" : "2026-11-26T04:25:01Z",
       "eventId" : "espn:soccer:all:401915517",
-      "pick" : "Bayer Leverkusen"
+      "pick" : "Bayer Leverkusen",
+      "lockedAt" : "2026-11-26T04:25:01Z"
     },
     {
-      "lockedAt" : "2026-11-27T14:55:26Z",
       "eventId" : "espn:soccer:all:401879225",
-      "pick" : "Chelsea"
+      "pick" : "Chelsea",
+      "lockedAt" : "2026-11-27T14:55:26Z"
     },
     {
-      "lockedAt" : "2026-11-27T14:55:36Z",
       "eventId" : "espn:soccer:all:401876392",
-      "pick" : "Paris FC"
+      "pick" : "Paris FC",
+      "lockedAt" : "2026-11-27T14:55:36Z"
     },
     {
-      "lockedAt" : "2026-11-27T14:55:39Z",
       "eventId" : "espn:soccer:all:401884720",
-      "pick" : "Borussia Mönchengladbach"
+      "pick" : "Borussia Mönchengladbach",
+      "lockedAt" : "2026-11-27T14:55:39Z"
     },
     {
-      "lockedAt" : "2026-11-27T14:56:00Z",
       "eventId" : "espn:soccer:all:401882789",
-      "pick" : "Real Madrid"
+      "pick" : "Real Madrid",
+      "lockedAt" : "2026-11-27T14:56:00Z"
     },
     {
-      "lockedAt" : "2026-11-27T14:56:06Z",
       "eventId" : "espn:soccer:all:401882793",
-      "pick" : "Atlético Madrid"
+      "pick" : "Atlético Madrid",
+      "lockedAt" : "2026-11-27T14:56:06Z"
     },
     {
-      "lockedAt" : "2026-11-29T15:32:39Z",
       "eventId" : "espn:soccer:all:401896720",
-      "pick" : "Olympiacos"
+      "pick" : "Olympiacos",
+      "lockedAt" : "2026-11-29T15:32:39Z"
     },
     {
-      "lockedAt" : "2026-11-29T15:32:45Z",
       "eventId" : "espn:soccer:all:401878753",
-      "pick" : "Arsenal"
+      "pick" : "Arsenal",
+      "lockedAt" : "2026-11-29T15:32:45Z"
     },
     {
-      "lockedAt" : "2026-11-30T15:45:24Z",
       "eventId" : "espn:soccer:all:401875019",
-      "pick" : "AC Milan"
+      "pick" : "AC Milan",
+      "lockedAt" : "2026-11-30T15:45:24Z"
     },
     {
-      "lockedAt" : "2026-11-30T15:46:00Z",
       "eventId" : "espn:soccer:all:401912257",
-      "pick" : "Internazionale"
+      "pick" : "Internazionale",
+      "lockedAt" : "2026-11-30T15:46:00Z"
     },
     {
-      "lockedAt" : "2026-12-01T18:17:45Z",
       "eventId" : "tsdb:2593121",
-      "pick" : "Olympiacos"
+      "pick" : "Olympiacos",
+      "lockedAt" : "2026-12-01T18:17:45Z"
     },
     {
-      "lockedAt" : "2026-12-01T18:17:48Z",
       "eventId" : "espn:soccer:all:401879222",
-      "pick" : "Chelsea"
+      "pick" : "Chelsea",
+      "lockedAt" : "2026-12-01T18:17:48Z"
     },
     {
-      "lockedAt" : "2026-12-01T18:17:58Z",
       "eventId" : "espn:soccer:all:401878750",
-      "pick" : "Arsenal"
+      "pick" : "Arsenal",
+      "lockedAt" : "2026-12-01T18:17:58Z"
     },
     {
-      "lockedAt" : "2026-12-01T18:18:02Z",
       "eventId" : "espn:soccer:all:401878751",
-      "pick" : "Aston Villa"
+      "pick" : "Aston Villa",
+      "lockedAt" : "2026-12-01T18:18:02Z"
     },
     {
-      "lockedAt" : "2026-12-01T18:18:04Z",
       "eventId" : "espn:soccer:all:401879219",
-      "pick" : "Liverpool"
+      "pick" : "Liverpool",
+      "lockedAt" : "2026-12-01T18:18:04Z"
     },
     {
-      "lockedAt" : "2026-12-01T18:18:10Z",
       "eventId" : "espn:soccer:all:401879218",
-      "pick" : "Manchester City"
+      "pick" : "Manchester City",
+      "lockedAt" : "2026-12-01T18:18:10Z"
     },
     {
-      "lockedAt" : "2026-12-01T18:18:13Z",
       "eventId" : "espn:soccer:all:401879217",
-      "pick" : "Newcastle United"
+      "pick" : "Newcastle United",
+      "lockedAt" : "2026-12-01T18:18:13Z"
     },
     {
-      "lockedAt" : "2026-12-01T18:18:21Z",
       "eventId" : "espn:soccer:all:401879223",
-      "pick" : "Brighton & Hove Albion"
+      "pick" : "Brighton & Hove Albion",
+      "lockedAt" : "2026-12-01T18:18:21Z"
     },
     {
-      "lockedAt" : "2026-12-01T18:18:26Z",
       "eventId" : "espn:soccer:all:401882698",
-      "pick" : "Real Madrid"
+      "pick" : "Real Madrid",
+      "lockedAt" : "2026-12-01T18:18:26Z"
     },
     {
-      "lockedAt" : "2026-12-01T18:18:29Z",
       "eventId" : "espn:soccer:all:401912495",
-      "pick" : "Como"
+      "pick" : "Como",
+      "lockedAt" : "2026-12-01T18:18:29Z"
     },
     {
-      "lockedAt" : "2026-12-03T03:46:03Z",
       "eventId" : "espn:soccer:all:401878749",
-      "pick" : "Fulham"
+      "pick" : "Fulham",
+      "lockedAt" : "2026-12-03T03:46:03Z"
     },
     {
-      "lockedAt" : "2026-12-03T03:46:06Z",
       "eventId" : "espn:soccer:all:401912261",
-      "pick" : "Juventus"
+      "pick" : "Juventus",
+      "lockedAt" : "2026-12-03T03:46:06Z"
+    },
+    {
+      "eventId" : "apib:508729",
+      "pick" : "Olympiacos",
+      "lockedAt" : "2026-12-04T04:09:51Z"
+    }
+  ],
+  "manualEvents" : [
+    {
+      "scheduledAt" : "2026-09-27T18:45:00Z",
+      "b" : "Greece",
+      "competition" : "UEFA Nations League",
+      "score" : "0-1",
+      "a" : "Germany",
+      "id" : "manual:88bc32d7-5d1e-4c1a-ac68-cf51d0b73be7",
+      "sport" : "soccer",
+      "winner" : "Greece",
+      "status" : "finished"
+    },
+    {
+      "scheduledAt" : "2026-09-27T17:00:00Z",
+      "b" : "PAOK",
+      "competition" : "Greek Basketball Super Cup",
+      "score" : "101-96",
+      "a" : "Olympiacos",
+      "id" : "manual:752abf9a-9055-4fbc-b8d6-265f68e8eefe",
+      "sport" : "nba",
+      "winner" : "Olympiacos",
+      "status" : "finished"
+    }
+  ],
+  "favoriteTeams" : [
+    {
+      "league" : "Greek Basket League",
+      "name" : "Olympiacos BC",
+      "tsdbId" : "135635",
+      "sport" : "basketball",
+      "badge" : "https://r2.thesportsdb.com/images/media/team/badge/4s5lug1676581220.png"
+    },
+    {
+      "league" : "English Premier League",
+      "name" : "Chelsea",
+      "tsdbId" : "133610",
+      "sport" : "soccer",
+      "badge" : "https://r2.thesportsdb.com/images/media/team/badge/pbf4ul1782638263.png"
+    },
+    {
+      "league" : "Greek Super League 1",
+      "name" : "Olympiacos",
+      "tsdbId" : "133754",
+      "sport" : "soccer",
+      "badge" : "https://r2.thesportsdb.com/images/media/team/badge/xckasq1721291508.png"
     }
   ]
 }
