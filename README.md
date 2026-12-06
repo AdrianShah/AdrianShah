@@ -137,9 +137,9 @@ Second Year **Computer Engineering** student at **York University** and a full-s
 <!-- COMMITS:AUTO:START -->
 <table>
 <tr><th>When</th><th>Repo</th><th>Commit</th><th>Message</th></tr>
+<tr><td>2026-12-05</td><td><a href="https://github.com/AdrianShah/Hivelane"><code>Hivelane</code></a></td><td><a href="https://github.com/AdrianShah/Hivelane/commit/408234365ef6a62fc756f086fc822a482b110fa1"><code>4082343</code></a></td><td>Merge pull request #140 from AdrianShah/dependabot/npm_and_…</td></tr>
+<tr><td>2026-12-05</td><td><a href="https://github.com/AdrianShah/Hivelane"><code>Hivelane</code></a></td><td><a href="https://github.com/AdrianShah/Hivelane/commit/48916a4895c9320e42d275ee8402ec235b54ce07"><code>48916a4</code></a></td><td>Merge pull request #139 from AdrianShah/dependabot/npm_and_…</td></tr>
 <tr><td>2026-11-28</td><td><a href="https://github.com/AdrianShah/Hivelane"><code>Hivelane</code></a></td><td><a href="https://github.com/AdrianShah/Hivelane/commit/858ed7b1a9bfd4d11e6bd0c6db82d8fa51035bb3"><code>858ed7b</code></a></td><td>Fix Windows paths in the shell golden tests and CodeQL find…</td></tr>
-<tr><td>2026-11-28</td><td><a href="https://github.com/AdrianShah/Hivelane"><code>Hivelane</code></a></td><td><a href="https://github.com/AdrianShah/Hivelane/commit/aed22179f7d7227885e607d44dfe564d78ce9ef7"><code>aed2217</code></a></td><td>Merge pull request #132 from AdrianShah/feat/shell-edits  C…</td></tr>
-<tr><td>2026-11-28</td><td><a href="https://github.com/AdrianShah/Hivelane"><code>Hivelane</code></a></td><td><a href="https://github.com/AdrianShah/Hivelane/commit/782ce3c32bc4f6d1c07a90179f553d8d72262bbf"><code>782ce3c</code></a></td><td>Build the expected rooted shell target on the command's dri…</td></tr>
 </table>
 <!-- COMMITS:AUTO:END -->
 
