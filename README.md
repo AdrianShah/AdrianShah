@@ -137,9 +137,9 @@ Second Year **Computer Engineering** student at **York University** and a full-s
 <!-- COMMITS:AUTO:START -->
 <table>
 <tr><th>When</th><th>Repo</th><th>Commit</th><th>Message</th></tr>
+<tr><td>2026-12-05</td><td><a href="https://github.com/AdrianShah/Hivelane"><code>Hivelane</code></a></td><td><a href="https://github.com/AdrianShah/Hivelane/commit/eeb0ca795200a4b7cde19a86c6ae1c2674ff3724"><code>eeb0ca7</code></a></td><td>Merge pull request #142 from AdrianShah/dependabot/npm_and_…</td></tr>
+<tr><td>2026-12-05</td><td><a href="https://github.com/AdrianShah/Hivelane"><code>Hivelane</code></a></td><td><a href="https://github.com/AdrianShah/Hivelane/commit/55ead243903591d6e514bc3f7cec5ceabb3eb965"><code>55ead24</code></a></td><td>Merge pull request #141 from AdrianShah/dependabot/pip/serv…</td></tr>
 <tr><td>2026-12-05</td><td><a href="https://github.com/AdrianShah/Hivelane"><code>Hivelane</code></a></td><td><a href="https://github.com/AdrianShah/Hivelane/commit/408234365ef6a62fc756f086fc822a482b110fa1"><code>4082343</code></a></td><td>Merge pull request #140 from AdrianShah/dependabot/npm_and_…</td></tr>
-<tr><td>2026-12-05</td><td><a href="https://github.com/AdrianShah/Hivelane"><code>Hivelane</code></a></td><td><a href="https://github.com/AdrianShah/Hivelane/commit/48916a4895c9320e42d275ee8402ec235b54ce07"><code>48916a4</code></a></td><td>Merge pull request #139 from AdrianShah/dependabot/npm_and_…</td></tr>
-<tr><td>2026-11-28</td><td><a href="https://github.com/AdrianShah/Hivelane"><code>Hivelane</code></a></td><td><a href="https://github.com/AdrianShah/Hivelane/commit/858ed7b1a9bfd4d11e6bd0c6db82d8fa51035bb3"><code>858ed7b</code></a></td><td>Fix Windows paths in the shell golden tests and CodeQL find…</td></tr>
 </table>
 <!-- COMMITS:AUTO:END -->
 
