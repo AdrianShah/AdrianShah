@@ -415,6 +415,10 @@
     "name": "Spanish Copa de la Reina",
     "slug": "esp.copa_de_la_reina"
   },
+  "20526": {
+    "name": "Paraguayan Supercopa",
+    "slug": "par.1.supercopa"
+  },
   "20649": {
     "name": "FIFA Women's World Cup Qualifying - UEFA",
     "slug": "fifa.wworldq.uefa"
