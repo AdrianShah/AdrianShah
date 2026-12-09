@@ -299,6 +299,10 @@
     "name": "English Women's Super League",
     "slug": "eng.w.1"
   },
+  "8103": {
+    "name": "Italian Supercoppa",
+    "slug": "ita.super_cup"
+  },
   "8107": {
     "name": "Copa Argentina",
     "slug": "arg.copa"
