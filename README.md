@@ -157,6 +157,11 @@ My calls on upcoming matches, made on my phone and stored in [`data/picks.json`]
 
 <p align="center"><b>Record: 131/193 (68%)</b> · Basketball: 12/14 (86%) · NBA: 2/3 (67%) · NHL: 1/2 (50%) · Soccer: 116/174 (67%)</p>
 
+| When | Match | Competition | My pick | Model |
+|---|---|---|---|---|
+| Dec 12, 2026 | <img src="https://a.espncdn.com/i/teamlogos/soccer/500/19970.png" width="20" height="20" alt="" /> Chelsea vs <img src="https://a.espncdn.com/i/teamlogos/soccer/500/21053.png" width="20" height="20" alt="" /> London City Lionesses | English Women's Super League | <img src="https://a.espncdn.com/i/teamlogos/soccer/500/19970.png" width="20" height="20" alt="" /> Chelsea | — |
+| Dec 12, 2026 | <img src="https://a.espncdn.com/i/teamlogos/soccer/500/382.png" width="20" height="20" alt="" /> Manchester City vs <img src="https://a.espncdn.com/i/teamlogos/soccer/500/363.png" width="20" height="20" alt="" /> Chelsea | English Premier League | Draw | <img src="https://a.espncdn.com/i/teamlogos/soccer/500/382.png" width="20" height="20" alt="" /> Manchester City <sub>66%</sub> |
+
 <details><summary>Recent results</summary>
 
 | Date | Match | Pick | Result | Me | Model |
