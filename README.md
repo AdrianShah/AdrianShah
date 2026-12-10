@@ -137,9 +137,9 @@ Second Year **Computer Engineering** student at **York University** and a full-s
 <!-- COMMITS:AUTO:START -->
 <table>
 <tr><th>When</th><th>Repo</th><th>Commit</th><th>Message</th></tr>
-<tr><td>2026-12-05</td><td><a href="https://github.com/AdrianShah/Hivelane"><code>Hivelane</code></a></td><td><a href="https://github.com/AdrianShah/Hivelane/commit/eeb0ca795200a4b7cde19a86c6ae1c2674ff3724"><code>eeb0ca7</code></a></td><td>Merge pull request #142 from AdrianShah/dependabot/npm_and_…</td></tr>
-<tr><td>2026-12-05</td><td><a href="https://github.com/AdrianShah/Hivelane"><code>Hivelane</code></a></td><td><a href="https://github.com/AdrianShah/Hivelane/commit/55ead243903591d6e514bc3f7cec5ceabb3eb965"><code>55ead24</code></a></td><td>Merge pull request #141 from AdrianShah/dependabot/pip/serv…</td></tr>
-<tr><td>2026-12-05</td><td><a href="https://github.com/AdrianShah/Hivelane"><code>Hivelane</code></a></td><td><a href="https://github.com/AdrianShah/Hivelane/commit/408234365ef6a62fc756f086fc822a482b110fa1"><code>4082343</code></a></td><td>Merge pull request #140 from AdrianShah/dependabot/npm_and_…</td></tr>
+<tr><td>2026-12-08</td><td><a href="https://github.com/AdrianShah/Hivelane"><code>Hivelane</code></a></td><td><a href="https://github.com/AdrianShah/Hivelane/commit/419015b55d0325260d921043ff79be6d1c543342"><code>419015b</code></a></td><td>Merge pull request #146 from AdrianShah/dependabot/npm_and_…</td></tr>
+<tr><td>2026-12-08</td><td><a href="https://github.com/AdrianShah/Hivelane"><code>Hivelane</code></a></td><td><a href="https://github.com/AdrianShah/Hivelane/commit/f13bb773fddb388d29912afa17eac615922911d6"><code>f13bb77</code></a></td><td>Merge pull request #149 from AdrianShah/dependabot/github_a…</td></tr>
+<tr><td>2026-12-08</td><td><a href="https://github.com/AdrianShah/Hivelane"><code>Hivelane</code></a></td><td><a href="https://github.com/AdrianShah/Hivelane/commit/bf62297109e0a839e770694c1eed04c1871c4f74"><code>bf62297</code></a></td><td>Merge pull request #147 from AdrianShah/dependabot/pip/serv…</td></tr>
 </table>
 <!-- COMMITS:AUTO:END -->
 
