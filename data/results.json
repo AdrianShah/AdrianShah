@@ -2295,5 +2295,17 @@
     "winner": "Bayern Munich",
     "score": "1-0",
     "finishedAt": "2026-12-04T22:40:41.205Z"
+  },
+  "espn:soccer:all:401902848": {
+    "sport": "soccer",
+    "competition": "English Women's Super League",
+    "a": "Chelsea",
+    "b": "London City Lionesses",
+    "scheduledAt": "2026-12-12T12:45:00.000Z",
+    "aLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/19970.png",
+    "bLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/21053.png",
+    "winner": "Chelsea",
+    "score": "5-1",
+    "finishedAt": "2026-12-12T18:46:03.430Z"
   }
 }
