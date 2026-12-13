@@ -2307,5 +2307,17 @@
     "winner": "Chelsea",
     "score": "5-1",
     "finishedAt": "2026-12-12T18:46:03.430Z"
+  },
+  "espn:soccer:all:401878742": {
+    "sport": "soccer",
+    "competition": "English Premier League",
+    "a": "Manchester City",
+    "b": "Chelsea",
+    "scheduledAt": "2026-12-12T17:30:00.000Z",
+    "aLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
+    "bLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
+    "winner": "draw",
+    "score": "3-3",
+    "finishedAt": "2026-12-13T09:14:21.362Z"
   }
 }

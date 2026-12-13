@@ -153,18 +153,15 @@ Second Year **Computer Engineering** student at **York University** and a full-s
 My calls on upcoming matches, made on my phone and stored in [`data/picks.json`](./data/picks.json).
 
 <!-- PREDICTIONS:AUTO:START -->
-<table align="center"><tr><td align="center" width="38%"><img src="https://a.espncdn.com/i/teamlogos/soccer/500/19970.png" width="56" height="56" alt="" /><br/><b>Chelsea</b></td><td align="center" width="24%">vs<br/><sub>English Women's Super League<br/>5-1</sub></td><td align="center" width="38%"><img src="https://a.espncdn.com/i/teamlogos/soccer/500/21053.png" width="56" height="56" alt="" /><br/><b>London City Lionesses</b></td></tr><tr><td colspan="3" align="center">Latest result: ✅ picked <b>Chelsea</b></td></tr></table>
+<table align="center"><tr><td align="center" width="38%"><img src="https://a.espncdn.com/i/teamlogos/soccer/500/382.png" width="56" height="56" alt="" /><br/><b>Manchester City</b></td><td align="center" width="24%">vs<br/><sub>English Premier League<br/>3-3</sub></td><td align="center" width="38%"><img src="https://a.espncdn.com/i/teamlogos/soccer/500/363.png" width="56" height="56" alt="" /><br/><b>Chelsea</b></td></tr><tr><td colspan="3" align="center">Latest result: ✅ picked <b>Draw</b></td></tr></table>
 
-<p align="center"><b>Record: 132/194 (68%)</b> · Basketball: 12/14 (86%) · NBA: 2/3 (67%) · NHL: 1/2 (50%) · Soccer: 117/175 (67%)</p>
-
-| When | Match | Competition | My pick | Model |
-|---|---|---|---|---|
-| Dec 12, 2026 | <img src="https://a.espncdn.com/i/teamlogos/soccer/500/382.png" width="20" height="20" alt="" /> Manchester City vs <img src="https://a.espncdn.com/i/teamlogos/soccer/500/363.png" width="20" height="20" alt="" /> Chelsea | English Premier League | Draw | <img src="https://a.espncdn.com/i/teamlogos/soccer/500/382.png" width="20" height="20" alt="" /> Manchester City <sub>66%</sub> |
+<p align="center"><b>Record: 133/195 (68%)</b> · Basketball: 12/14 (86%) · NBA: 2/3 (67%) · NHL: 1/2 (50%) · Soccer: 118/176 (67%)</p>
 
 <details><summary>Recent results</summary>
 
 | Date | Match | Pick | Result | Me | Model |
 |---|---|---|---|---|---|
+| Dec 12, 2026 | <img src="https://a.espncdn.com/i/teamlogos/soccer/500/382.png" width="20" height="20" alt="" /> Manchester City vs <img src="https://a.espncdn.com/i/teamlogos/soccer/500/363.png" width="20" height="20" alt="" /> Chelsea<br/><sub>English Premier League</sub> | Draw | 3-3 | ✅ | ❌ <sub>Manchester City</sub> |
 | Dec 12, 2026 | <img src="https://a.espncdn.com/i/teamlogos/soccer/500/19970.png" width="20" height="20" alt="" /> Chelsea vs <img src="https://a.espncdn.com/i/teamlogos/soccer/500/21053.png" width="20" height="20" alt="" /> London City Lionesses<br/><sub>English Women's Super League</sub> | <img src="https://a.espncdn.com/i/teamlogos/soccer/500/19970.png" width="20" height="20" alt="" /> Chelsea | 5-1 | ✅ | — |
 | Dec 4, 2026 | <img src="https://a.espncdn.com/i/teamlogos/soccer/500/398.png" width="20" height="20" alt="" /> Sheffield United vs <img src="https://a.espncdn.com/i/teamlogos/soccer/500/371.png" width="20" height="20" alt="" /> West Ham United<br/><sub>English League Championship</sub> | <img src="https://a.espncdn.com/i/teamlogos/soccer/500/371.png" width="20" height="20" alt="" /> West Ham United | 1-1 | ❌ | ❌ <sub>West Ham United</sub> |
 | Dec 4, 2026 | <img src="https://a.espncdn.com/i/teamlogos/soccer/500/132.png" width="20" height="20" alt="" /> Bayern Munich vs <img src="https://a.espncdn.com/i/teamlogos/soccer/500/3307.png" width="20" height="20" alt="" /> SC Paderborn 07<br/><sub>German Bundesliga</sub> | <img src="https://a.espncdn.com/i/teamlogos/soccer/500/132.png" width="20" height="20" alt="" /> Bayern Munich | 1-0 | ✅ | ✅ <sub>Bayern Munich</sub> |
@@ -174,12 +171,11 @@ My calls on upcoming matches, made on my phone and stored in [`data/picks.json`]
 | Dec 2, 2026 | <img src="https://a.espncdn.com/i/teamlogos/soccer/500/349.png" width="20" height="20" alt="" /> AFC Bournemouth vs <img src="https://a.espncdn.com/i/teamlogos/soccer/500/331.png" width="20" height="20" alt="" /> Brighton & Hove Albion<br/><sub>English Premier League</sub> | <img src="https://a.espncdn.com/i/teamlogos/soccer/500/331.png" width="20" height="20" alt="" /> Brighton & Hove Albion | 0-0 | ❌ | ❌ <sub>AFC Bournemouth</sub> |
 | Dec 2, 2026 | <img src="https://a.espncdn.com/i/teamlogos/soccer/500/361.png" width="20" height="20" alt="" /> Newcastle United vs <img src="https://a.espncdn.com/i/teamlogos/soccer/500/360.png" width="20" height="20" alt="" /> Manchester United<br/><sub>English Premier League</sub> | <img src="https://a.espncdn.com/i/teamlogos/soccer/500/361.png" width="20" height="20" alt="" /> Newcastle United | 2-1 | ✅ | ✅ <sub>Newcastle United</sub> |
 | Dec 2, 2026 | <img src="https://a.espncdn.com/i/teamlogos/soccer/500/362.png" width="20" height="20" alt="" /> Aston Villa vs <img src="https://a.espncdn.com/i/teamlogos/soccer/500/368.png" width="20" height="20" alt="" /> Everton<br/><sub>English Premier League</sub> | <img src="https://a.espncdn.com/i/teamlogos/soccer/500/362.png" width="20" height="20" alt="" /> Aston Villa | 2-1 | ✅ | ✅ <sub>Aston Villa</sub> |
-| Dec 2, 2026 | <img src="https://a.espncdn.com/i/teamlogos/soccer/500/337.png" width="20" height="20" alt="" /> Brentford vs <img src="https://a.espncdn.com/i/teamlogos/soccer/500/359.png" width="20" height="20" alt="" /> Arsenal<br/><sub>English Premier League</sub> | <img src="https://a.espncdn.com/i/teamlogos/soccer/500/359.png" width="20" height="20" alt="" /> Arsenal | 1-1 | ❌ | ❌ <sub>Arsenal</sub> |
 
 </details>
 
-<p align="center">🤖 <b>Me vs the Model</b>: on the 140 games we both called, <b>me 95/140 (68%)</b> vs <b>the model 98/140 (70%)</b>.<br/>
-<sub>Across all 6016 of its decided picks the model is 3206/6016 (53%), Brier 0.574. <a href="https://c-sports-predictor.vercel.app">Every prediction it makes →</a></sub></p>
+<p align="center">🤖 <b>Me vs the Model</b>: on the 141 games we both called, <b>me 96/141 (68%)</b> vs <b>the model 98/141 (70%)</b>.<br/>
+<sub>Across all 6082 of its decided picks the model is 3239/6082 (53%), Brier 0.574. <a href="https://c-sports-predictor.vercel.app">Every prediction it makes →</a></sub></p>
 
 <sub>Picks lock at kickoff and are committed from my phone, so git history is the audit trail. Draw is a valid pick; knockout ties are settled by extra time and penalties. Cancelled matches are void. Times in Toronto. The model's picks come from [C-Sports-Predictor](https://github.com/AdrianShah/C-Sports-Predictor) and follow the same rules.</sub>
 <!-- PREDICTIONS:AUTO:END -->
