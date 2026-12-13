@@ -153,9 +153,16 @@ Second Year **Computer Engineering** student at **York University** and a full-s
 My calls on upcoming matches, made on my phone and stored in [`data/picks.json`](./data/picks.json).
 
 <!-- PREDICTIONS:AUTO:START -->
-<table align="center"><tr><td align="center" width="38%"><img src="https://a.espncdn.com/i/teamlogos/soccer/500/382.png" width="56" height="56" alt="" /><br/><b>Manchester City</b></td><td align="center" width="24%">vs<br/><sub>English Premier League<br/>3-3</sub></td><td align="center" width="38%"><img src="https://a.espncdn.com/i/teamlogos/soccer/500/363.png" width="56" height="56" alt="" /><br/><b>Chelsea</b></td></tr><tr><td colspan="3" align="center">Latest result: ✅ picked <b>Draw</b></td></tr></table>
+<table align="center"><tr><td align="center" width="38%"><img src="https://a.espncdn.com/i/teamlogos/soccer/500/6790.png" width="56" height="56" alt="" /><br/><b>Atromitos</b></td><td align="center" width="24%">vs<br/><sub>Greek Super League<br/>Today 10:00 AM EST</sub></td><td align="center" width="38%"><img src="https://a.espncdn.com/i/teamlogos/soccer/500/435.png" width="56" height="56" alt="" /><br/><b>Olympiacos</b></td></tr><tr><td colspan="3" align="center">🎯 <b>My pick: Olympiacos</b></td></tr></table>
 
 <p align="center"><b>Record: 133/195 (68%)</b> · Basketball: 12/14 (86%) · NBA: 2/3 (67%) · NHL: 1/2 (50%) · Soccer: 118/176 (67%)</p>
+
+| When | Match | Competition | My pick | Model |
+|---|---|---|---|---|
+| Dec 13, 2026 | <img src="https://a.espncdn.com/i/teamlogos/soccer/500/6790.png" width="20" height="20" alt="" /> Atromitos vs <img src="https://a.espncdn.com/i/teamlogos/soccer/500/435.png" width="20" height="20" alt="" /> Olympiacos | Greek Super League | <img src="https://a.espncdn.com/i/teamlogos/soccer/500/435.png" width="20" height="20" alt="" /> Olympiacos | <img src="https://a.espncdn.com/i/teamlogos/soccer/500/435.png" width="20" height="20" alt="" /> Olympiacos <sub>61%</sub> |
+| Dec 13, 2026 | <img src="https://a.espncdn.com/i/teamlogos/soccer/500/388.png" width="20" height="20" alt="" /> Coventry City vs <img src="https://a.espncdn.com/i/teamlogos/soccer/500/362.png" width="20" height="20" alt="" /> Aston Villa | English Premier League | <img src="https://a.espncdn.com/i/teamlogos/soccer/500/362.png" width="20" height="20" alt="" /> Aston Villa | <img src="https://a.espncdn.com/i/teamlogos/soccer/500/362.png" width="20" height="20" alt="" /> Aston Villa <sub>53%</sub> |
+| Dec 13, 2026 | <img src="https://a.espncdn.com/i/teamlogos/soccer/500/114.png" width="20" height="20" alt="" /> Napoli vs <img src="https://a.espncdn.com/i/teamlogos/soccer/500/103.png" width="20" height="20" alt="" /> AC Milan | Italian Serie A | <img src="https://a.espncdn.com/i/teamlogos/soccer/500/103.png" width="20" height="20" alt="" /> AC Milan | <img src="https://a.espncdn.com/i/teamlogos/soccer/500/103.png" width="20" height="20" alt="" /> AC Milan <sub>42%</sub> |
+| Dec 13, 2026 | <img src="https://a.espncdn.com/i/teamlogos/soccer/500/86.png" width="20" height="20" alt="" /> Real Madrid vs <img src="https://a.espncdn.com/i/teamlogos/soccer/500/97.png" width="20" height="20" alt="" /> Osasuna | Spanish LALIGA | <img src="https://a.espncdn.com/i/teamlogos/soccer/500/86.png" width="20" height="20" alt="" /> Real Madrid | <img src="https://a.espncdn.com/i/teamlogos/soccer/500/86.png" width="20" height="20" alt="" /> Real Madrid <sub>85%</sub> |
 
 <details><summary>Recent results</summary>
 
