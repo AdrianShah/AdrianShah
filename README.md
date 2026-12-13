@@ -153,7 +153,7 @@ Second Year **Computer Engineering** student at **York University** and a full-s
 My calls on upcoming matches, made on my phone and stored in [`data/picks.json`](./data/picks.json).
 
 <!-- PREDICTIONS:AUTO:START -->
-<table align="center"><tr><td align="center" width="38%"><img src="https://a.espncdn.com/i/teamlogos/soccer/500/382.png" width="56" height="56" alt="" /><br/><b>Manchester City</b></td><td align="center" width="24%">vs<br/><sub>English Premier League<br/>Today 12:30 PM EST</sub></td><td align="center" width="38%"><img src="https://a.espncdn.com/i/teamlogos/soccer/500/363.png" width="56" height="56" alt="" /><br/><b>Chelsea</b></td></tr><tr><td colspan="3" align="center">🎯 <b>My pick: Draw</b></td></tr></table>
+<table align="center"><tr><td align="center" width="38%"><img src="https://a.espncdn.com/i/teamlogos/soccer/500/19970.png" width="56" height="56" alt="" /><br/><b>Chelsea</b></td><td align="center" width="24%">vs<br/><sub>English Women's Super League<br/>5-1</sub></td><td align="center" width="38%"><img src="https://a.espncdn.com/i/teamlogos/soccer/500/21053.png" width="56" height="56" alt="" /><br/><b>London City Lionesses</b></td></tr><tr><td colspan="3" align="center">Latest result: ✅ picked <b>Chelsea</b></td></tr></table>
 
 <p align="center"><b>Record: 132/194 (68%)</b> · Basketball: 12/14 (86%) · NBA: 2/3 (67%) · NHL: 1/2 (50%) · Soccer: 117/175 (67%)</p>
 
