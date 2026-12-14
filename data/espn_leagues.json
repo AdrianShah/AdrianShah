@@ -371,6 +371,10 @@
     "name": "UEFA Women's Champions League",
     "slug": "uefa.wchampions"
   },
+  "19705": {
+    "name": "Argentine Trofeo de Campeones",
+    "slug": "arg.trofeo_de_la_campeones"
+  },
   "19725": {
     "name": "Non-FIFA Friendly",
     "slug": "nonfifa"
