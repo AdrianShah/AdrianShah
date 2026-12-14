@@ -2319,5 +2319,89 @@
     "winner": "draw",
     "score": "3-3",
     "finishedAt": "2026-12-13T09:14:21.362Z"
+  },
+  "espn:soccer:all:401896712": {
+    "sport": "soccer",
+    "competition": "Greek Super League",
+    "a": "Atromitos",
+    "b": "Olympiacos",
+    "scheduledAt": "2026-12-13T15:00:00.000Z",
+    "aLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/6790.png",
+    "bLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/435.png",
+    "winner": "Olympiacos",
+    "score": "1-2",
+    "finishedAt": "2026-12-14T01:15:09.947Z"
+  },
+  "espn:soccer:all:401879208": {
+    "sport": "soccer",
+    "competition": "English Premier League",
+    "a": "Coventry City",
+    "b": "Aston Villa",
+    "scheduledAt": "2026-12-13T16:30:00.000Z",
+    "aLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
+    "bLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/362.png",
+    "winner": "Aston Villa",
+    "score": "0-6",
+    "finishedAt": "2026-12-14T01:15:10.005Z"
+  },
+  "espn:soccer:all:401875028": {
+    "sport": "soccer",
+    "competition": "Italian Serie A",
+    "a": "Napoli",
+    "b": "AC Milan",
+    "scheduledAt": "2026-12-13T19:45:00.000Z",
+    "aLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/114.png",
+    "bLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/103.png",
+    "winner": "draw",
+    "score": "1-1",
+    "finishedAt": "2026-12-14T01:15:10.078Z"
+  },
+  "espn:soccer:all:401882769": {
+    "sport": "soccer",
+    "competition": "Spanish LALIGA",
+    "a": "Real Madrid",
+    "b": "Osasuna",
+    "scheduledAt": "2026-12-13T20:00:00.000Z",
+    "aLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/86.png",
+    "bLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/97.png",
+    "winner": "Real Madrid",
+    "score": "5-0",
+    "finishedAt": "2026-12-14T01:15:10.167Z"
+  },
+  "espn:soccer:all:401878745": {
+    "sport": "soccer",
+    "competition": "English Premier League",
+    "a": "Brighton & Hove Albion",
+    "b": "Everton",
+    "scheduledAt": "2026-12-13T14:00:00.000Z",
+    "aLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
+    "bLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
+    "winner": "Brighton & Hove Albion",
+    "score": "2-1",
+    "finishedAt": "2026-12-14T01:15:10.230Z"
+  },
+  "espn:soccer:all:401878741": {
+    "sport": "soccer",
+    "competition": "English Premier League",
+    "a": "Sunderland",
+    "b": "Nottingham Forest",
+    "scheduledAt": "2026-12-13T14:00:00.000Z",
+    "aLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/366.png",
+    "bLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
+    "winner": "draw",
+    "score": "2-2",
+    "finishedAt": "2026-12-14T01:15:10.324Z"
+  },
+  "espn:soccer:all:401878746": {
+    "sport": "soccer",
+    "competition": "English Premier League",
+    "a": "Arsenal",
+    "b": "AFC Bournemouth",
+    "scheduledAt": "2026-12-13T14:00:00.000Z",
+    "aLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/359.png",
+    "bLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/349.png",
+    "winner": "Arsenal",
+    "score": "4-1",
+    "finishedAt": "2026-12-14T01:15:10.414Z"
   }
 }
