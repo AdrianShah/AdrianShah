@@ -3,8 +3,8 @@
 #
 # Commits the given paths and pushes, surviving races with the app (picks
 # arrive seconds apart) and other workflows. After each rebase the picks block
-# is re-rendered, so whichever run pushes last leaves README.md matching the
-# newest picks.json, even when an older render run was skipped or cancelled.
+# and picks banner are re-rendered, so whichever run pushes last leaves
+# README.md and the banner matching the newest picks.json.
 set -euo pipefail
 
 msg=$1
@@ -33,8 +33,9 @@ for attempt in 1 2 3 4 5; do
   fi
 
   node scripts/render_readme.js
-  if ! git diff --quiet README.md; then
-    git add README.md
+  python3 scripts/build_banner.py --picks-only
+  if ! git diff --quiet README.md assets/picks-banner.svg; then
+    git add README.md assets/picks-banner.svg
     git commit -q --amend --no-edit
   fi
 

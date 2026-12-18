@@ -35,6 +35,9 @@ jobs:
       - name: Render README
         run: node scripts/render_readme.js
 
+      - name: Refresh picks banner
+        run: python3 scripts/build_banner.py --picks-only
+
       - name: Commit & push
         run: |
-          scripts/commit_and_push.sh "chore: score results" data/results.json data/model_results.json README.md
+          scripts/commit_and_push.sh "chore: score results" data/results.json data/model_results.json README.md assets/picks-banner.svg

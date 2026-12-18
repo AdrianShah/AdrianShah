@@ -96,3 +96,16 @@ test("content without model data is unchanged", () => {
   const out = buildContent(data());
   assert.doesNotMatch(out, /Model/);
 });
+
+test("picks summary uses the same scored record as the README", () => {
+  const { summary } = require("../scripts/picks_summary");
+  const sample = withModel();
+  const stats = summary(sample);
+  const rows = buildRows(sample);
+  const overall = record(rows);
+  assert.strictEqual(stats.correct, overall.correct);
+  assert.strictEqual(stats.total, overall.total);
+  assert.strictEqual(stats.both, 1);
+  assert.strictEqual(stats.mine, 1);
+  assert.strictEqual(stats.theirs, 0);
+});

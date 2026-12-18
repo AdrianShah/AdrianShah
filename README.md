@@ -1,9 +1,9 @@
 <p align="center">
-  <img src="./assets/banner.svg" width="100%" alt="Adrian Shahnazari Darcheh. Welcome to my GitHub. Projects: elenchus, humancraft, hivelane. CE at York, looking for 2027 internships." />
+  <img src="./assets/banner.svg" width="100%" alt="Adrian Shahnazari Darcheh. Welcome to my GitHub. Interests: soccer, videogames, engineering. Projects: elenchus, humancraft, hivelane. CE at York, looking for 2027 internships." />
 </p>
 
 <p align="center">
-  <img src="./assets/picks-banner.svg" width="100%" alt="Picks: my calls on upcoming matches, made on my phone. Picks lock at kickoff. Finished games are scored on this page. Me vs the model compares my record with the prediction model." />
+  <img src="./assets/picks-banner.svg" width="100%" alt="Picks record, updated from the same results as the Picks section. Calls are made on my phone, lock at kickoff, and are scored on this page." />
 </p>
 
 <div align="center">
