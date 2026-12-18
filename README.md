@@ -1,6 +1,12 @@
-<div align="center">
+<p align="center">
+  <img src="./assets/banner.svg" width="100%" alt="Adrian Shahnazari Darcheh. Welcome to my GitHub. Projects: elenchus, humancraft, hivelane. CE at York, looking for 2027 internships." />
+</p>
 
-![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&duration=6000&pause=2500&color=58A6FF&center=true&vCenter=true&width=700&lines=Adrian+Shahnazari+Darcheh)
+<p align="center">
+  <img src="./assets/picks-banner.svg" width="100%" alt="Picks: my calls on upcoming matches, made on my phone. Picks lock at kickoff. Finished games are scored on this page. Me vs the model compares my record with the prediction model." />
+</p>
+
+<div align="center">
 
 <p>
   <a href="https://adrianshahnazari.vercel.app/"><img src="https://img.shields.io/badge/Website-adrianshahnazari.vercel.app-0aa?style=flat-square" alt="Website" /></a>
