@@ -15,8 +15,10 @@ SVG loaded as an image cannot fetch other files.
 
 import argparse
 import base64
+import hashlib
 import json
 import math
+import re
 import subprocess
 from pathlib import Path
 
@@ -616,8 +618,27 @@ def build_picks():
         f"Calls are made on my phone, lock at kickoff, and are scored on this page. {line}."
     )
     out = ROOT / "assets" / "picks-banner.svg"
-    out.write_text(svg_doc(banner, height, xml(label), body))
+    svg = svg_doc(banner, height, xml(label), body)
+    out.write_text(svg)
+    stamp_picks_banner(svg)
     print(f"wrote {out.relative_to(ROOT)} ({out.stat().st_size / 1024:.1f} KB)")
+
+
+def stamp_picks_banner(svg):
+    """Point the README at this exact banner, so GitHub does not keep a cached copy."""
+    digest = hashlib.sha256(svg.encode()).hexdigest()[:10]
+    readme = ROOT / "README.md"
+    text = readme.read_text()
+    updated, count = re.subn(
+        r'src="\./assets/picks-banner\.svg(?:\?v=[0-9a-f]+)?"',
+        f'src="./assets/picks-banner.svg?v={digest}"',
+        text,
+        count=1,
+    )
+    if count != 1:
+        raise SystemExit("README.md is missing the picks banner image")
+    if updated != text:
+        readme.write_text(updated)
 
 
 if __name__ == "__main__":

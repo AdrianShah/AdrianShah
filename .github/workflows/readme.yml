@@ -7,6 +7,8 @@ on:
       - "data/picks.json"
       - "scripts/render_readme.js"
       - "scripts/lib/**"
+      - "scripts/build_banner.py"
+      - "scripts/picks_summary.js"
   workflow_dispatch: {}
 
 permissions:
