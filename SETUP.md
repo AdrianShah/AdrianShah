@@ -38,7 +38,7 @@ without it, none of the auto-updated sections will work.
   - `fixtures.yml` (twice daily): every ESPN soccer league for 7 days (main leagues 14),
     NBA/NHL/WNBA, and API-Sports basketball, per `config/competitions.json`
   - `results.yml` (every 3h): scores picked matches, re-renders the README
-  - `readme.yml` (on push to `data/picks.json`): tests + re-renders the README
+  - `readme.yml` (on push to `data/picks.json`): tests, re-renders the README, and rebuilds `assets/picks-banner.svg`
   - Draw is a valid soccer pick. Picks locked after kickoff don't count.
   - World Cup 2026 YAML and scripts are in `archive/` (migrated by `scripts/migrate_wc.js`).
 - **Pitchside Commits** is fully automated. No manual edits needed.
