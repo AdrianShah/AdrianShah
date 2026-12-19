@@ -109,3 +109,17 @@ test("picks summary uses the same scored record as the README", () => {
   assert.strictEqual(stats.mine, 1);
   assert.strictEqual(stats.theirs, 0);
 });
+
+test("picks summary features the same match the README card would", () => {
+  const { summary } = require("../scripts/picks_summary");
+  const sample = data();
+  // Drop the upcoming pick so the featured match is the latest scored result,
+  // independent of whether that kickoff falls on today's Toronto date.
+  sample.picks.picks = sample.picks.picks.filter((p) => p.eventId !== "fd:3");
+  const stats = summary(sample);
+  assert.strictEqual(stats.featured.kind, "latest");
+  assert.strictEqual(stats.featured.a, "A");
+  assert.strictEqual(stats.featured.b, "B");
+  assert.strictEqual(stats.featured.pick, "A");
+  assert.strictEqual(stats.featured.outcome, "incorrect");
+});

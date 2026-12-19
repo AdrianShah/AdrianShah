@@ -2,7 +2,8 @@
 """Generate the animated profile banners.
 
 assets/banner.svg is the looping intro: name, interests, projects, then CE at York.
-assets/picks-banner.svg sits under it and shows the live picks record.
+assets/picks-banner.svg sits under it and shows the live picks record,
+the head-to-head with the model, and the featured match.
 
 Both are animated SVGs with no JavaScript, so they play inside a GitHub
 README image. Motion is CSS keyframes. Blur uses SMIL because Safari does
@@ -15,6 +16,7 @@ SVG loaded as an image cannot fetch other files.
 import argparse
 import base64
 import json
+import math
 import subprocess
 from pathlib import Path
 
@@ -45,13 +47,6 @@ PROJECTS = [
     ("hivelane", "hivelane.jpg"),
 ]
 CARD_W, CARD_H, CARD_GAP = 340, 188, 28
-
-PICK_STEPS = [
-    ("01", "pick", "made on my phone"),
-    ("02", "lock", "at kickoff"),
-    ("03", "score", "on this page"),
-]
-
 
 class Banner:
     def __init__(self, loop):
@@ -210,15 +205,152 @@ def svg_doc(banner, height, label, body):
 """
 
 
-def soccer_ball(cx, cy, r=34):
-    """A simple ball: white disc, dark pentagon, and seams."""
+def _norm(v):
+    length = math.sqrt(v[0] ** 2 + v[1] ** 2 + v[2] ** 2)
+    return (v[0] / length, v[1] / length, v[2] / length)
+
+
+def _dot(a, b):
+    return a[0] * b[0] + a[1] * b[1] + a[2] * b[2]
+
+
+def _add(a, b):
+    return (a[0] + b[0], a[1] + b[1], a[2] + b[2])
+
+
+def _sub(a, b):
+    return (a[0] - b[0], a[1] - b[1], a[2] - b[2])
+
+
+def _mul(a, s):
+    return (a[0] * s, a[1] * s, a[2] * s)
+
+
+def _cross(a, b):
+    return (a[1] * b[2] - a[2] * b[1], a[2] * b[0] - a[0] * b[2], a[0] * b[1] - a[1] * b[0])
+
+
+def _ball_panels():
+    """Pentagons and hexagons of a truncated icosahedron, on the unit sphere."""
+    phi = (1 + math.sqrt(5)) / 2
+    raw = []
+    for i in (-1, 1):
+        for j in (-1, 1):
+            raw.extend(((0, i, j * phi), (i, j * phi, 0), (j * phi, 0, i)))
+    verts = []
+    for v in (_norm(p) for p in raw):
+        if not any(_dot(v, u) > 0.999 for u in verts):
+            verts.append(v)
+
+    edge = min(math.dist(a, b) for i, a in enumerate(verts) for b in verts[i + 1 :])
+    adj = {i: [] for i in range(len(verts))}
+    edges = []
+    for i, a in enumerate(verts):
+        for j in range(i + 1, len(verts)):
+            if abs(math.dist(a, verts[j]) - edge) < 1e-6:
+                edges.append((i, j))
+                adj[i].append(j)
+                adj[j].append(i)
+
+    faces = []
+    for i in range(len(verts)):
+        for j in adj[i]:
+            if j <= i:
+                continue
+            for k in adj[i]:
+                if k > j and k in adj[j]:
+                    faces.append((i, j, k))
+
+    # Cut each edge at one third, which turns vertices into pentagons and faces into hexagons.
+    pts = {}
+    for i, j in edges:
+        pts[(i, j)] = _norm(_add(_mul(verts[i], 2), verts[j]))
+        pts[(j, i)] = _norm(_add(verts[i], _mul(verts[j], 2)))
+
+    pentagons = []
+    for i, nbrs in adj.items():
+        normal = verts[i]
+        ref = (1, 0, 0) if abs(normal[0]) < 0.9 else (0, 1, 0)
+        t1 = _norm(_cross(normal, ref))
+        t2 = _cross(normal, t1)
+        ordered = sorted(
+            nbrs,
+            key=lambda j: math.atan2(_dot(_sub(verts[j], normal), t2), _dot(_sub(verts[j], normal), t1)),
+        )
+        pentagons.append([pts[(i, j)] for j in ordered])
+
+    hexagons = []
+    for a, b, c in faces:
+        normal = _cross(_sub(verts[b], verts[a]), _sub(verts[c], verts[a]))
+        centroid = _norm(_add(_add(verts[a], verts[b]), verts[c]))
+        if _dot(normal, centroid) < 0:
+            b, c = c, b
+        hexagons.append(
+            [pts[(a, b)], pts[(b, a)], pts[(b, c)], pts[(c, b)], pts[(c, a)], pts[(a, c)]]
+        )
+    return pentagons, hexagons
+
+
+def _rotate_to_front(p, axis):
+    axis = _norm(axis)
+    v = _cross(axis, (0, 0, 1))
+    c = _dot(axis, (0, 0, 1))
+    if c < -0.999999:
+        return (-p[0], -p[1], -p[2])
+    s = math.sqrt(_dot(v, v))
+    if s < 1e-8:
+        return p
+    k = _mul(v, 1 / s)
+    return _add(_add(_mul(p, c), _mul(_cross(k, p), s)), _mul(k, _dot(k, p) * (1 - c)))
+
+
+def soccer_ball(cx, cy, r, uid):
+    """A soccer ball drawn from the real panel layout, tilted so the seams read."""
+    pentagons, hexagons = _ball_panels()
+    center = (0, 0, 0)
+    for p in pentagons[0]:
+        center = _add(center, p)
+    axis = _norm(center)
+    tilt_x, tilt_y = math.radians(-16), math.radians(22)
+
+    def orient(p):
+        p = _rotate_to_front(p, axis)
+        y = p[1] * math.cos(tilt_x) - p[2] * math.sin(tilt_x)
+        z = p[1] * math.sin(tilt_x) + p[2] * math.cos(tilt_x)
+        x = p[0] * math.cos(tilt_y) + z * math.sin(tilt_y)
+        z = -p[0] * math.sin(tilt_y) + z * math.cos(tilt_y)
+        return (x, y, z)
+
+    stroke = max(1.05, r * 0.03)
+    panels = []
+    for faces, fill in ((hexagons, "#f4f6f8"), (pentagons, "#1c1c1e")):
+        for face in faces:
+            pts = [orient(p) for p in face]
+            depth = sum(p[2] for p in pts) / len(pts)
+            if depth < 0.08:
+                continue
+            poly = " ".join(f"{cx + p[0] * r:.2f},{cy - p[1] * r:.2f}" for p in pts)
+            panels.append(
+                (
+                    depth,
+                    f'<polygon points="{poly}" fill="{fill}" stroke="#1a1a1a" '
+                    f'stroke-width="{stroke:.2f}" stroke-linejoin="round"/>',
+                )
+            )
+    panels.sort(key=lambda item: item[0])
+    body = "".join(panel for _, panel in panels)
     return (
-        f'<g transform="translate({cx} {cy})">'
-        f'<circle r="{r}" fill="#f7f7f4" stroke="#d5e4f6" stroke-width="1.5"/>'
-        f'<polygon points="0,-13 12,-4 8,11 -8,11 -12,-4" fill="#1d1d1f"/>'
-        f'<path d="M0,-13 L0,-{r - 2} M12,-4 L{r - 4},-16 M8,11 L18,{r - 8} M-8,11 L-18,{r - 8} M-12,-4 L-{r - 4},-16" '
-        f'fill="none" stroke="#1d1d1f" stroke-width="2.2" stroke-linecap="round"/>'
-        f'<path d="M-22,-8 Q0,-2 22,-8 M-16,20 Q0,14 16,20" fill="none" stroke="#1d1d1f" stroke-width="1.6"/>'
+        f"<g>"
+        f'<clipPath id="{uid}c"><circle cx="{cx}" cy="{cy}" r="{r}"/></clipPath>'
+        f'<radialGradient id="{uid}s" cx="36%" cy="30%" r="72%">'
+        f'<stop offset="0" stop-color="#ffffff" stop-opacity=".5"/>'
+        f'<stop offset=".55" stop-color="#ffffff" stop-opacity="0"/>'
+        f'<stop offset="1" stop-color="#0b1c33" stop-opacity=".26"/>'
+        f"</radialGradient>"
+        f'<circle cx="{cx}" cy="{cy}" r="{r}" fill="#eef2f6"/>'
+        f'<g clip-path="url(#{uid}c)">{body}'
+        f'<circle cx="{cx}" cy="{cy}" r="{r}" fill="url(#{uid}s)"/></g>'
+        f'<circle cx="{cx}" cy="{cy}" r="{r - 0.6}" fill="none" stroke="#d7e3f2" stroke-width="1.3"/>'
         f"</g>"
     )
 
@@ -236,18 +368,34 @@ def controller(cx, cy):
     )
 
 
-def git_graph(cx, cy):
-    """A small commit graph: a main line, a branch, and a merge."""
+def gear(cx, cy):
+    """An eight-tooth cog. The hole is cut out so the banner glow shows through."""
+    teeth, outer, root, hole = 8, 36, 27, 11
+    pts = []
+    for i in range(teeth):
+        start = (i / teeth) * math.tau - math.pi / 2
+        span = math.tau / teeth
+        tooth = span * 0.38
+        chamfer = span * 0.045
+        tooth_a = start + (span - tooth) / 2
+        tooth_b = tooth_a + tooth
+        for ang, rad in (
+            (start, root),
+            (tooth_a - chamfer, root),
+            (tooth_a + chamfer * 0.3, outer),
+            (tooth_b - chamfer * 0.3, outer),
+            (tooth_b + chamfer, root),
+        ):
+            pts.append((cx + math.cos(ang) * rad, cy + math.sin(ang) * rad))
+    ring = " ".join(f"{x:.2f},{y:.2f}" for x, y in pts)
+    hole_path = (
+        f"M{cx - hole:.2f},{cy:.2f} "
+        f"a{hole},{hole} 0 1,0 {hole * 2},0 "
+        f"a{hole},{hole} 0 1,0 {-hole * 2},0"
+    )
     return (
-        f'<g transform="translate({cx} {cy})" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round">'
-        '<path d="M-8,-36 V36"/>'
-        '<path d="M-8,-8 C18,-8 22,4 22,16"/>'
-        '<path d="M22,16 C22,28 8,32 -8,32"/>'
-        '<circle cx="-8" cy="-36" r="6" fill="#034694"/>'
-        '<circle cx="-8" cy="-8" r="6" fill="#034694"/>'
-        '<circle cx="22" cy="16" r="6" fill="#034694"/>'
-        '<circle cx="-8" cy="32" r="6" fill="#ffffff"/>'
-        "</g>"
+        f'<path fill-rule="evenodd" fill="#ffffff" fill-opacity=".16" stroke="#ffffff" '
+        f'stroke-width="2.8" stroke-linejoin="round" d="M{ring} Z {hole_path}"/>'
     )
 
 
@@ -301,16 +449,16 @@ def scene_interests(banner):
     groups = []
 
     soccer = (
-        f'<image href="data:image/png;base64,{crest}" x="168" y="78" width="92" height="92"/>'
-        + soccer_ball(292, 124, 32)
+        f'<image href="data:image/png;base64,{crest}" x="156" y="82" width="84" height="84"/>'
+        + soccer_ball(298, 124, 42, banner.uid("ball"))
         + f'<text class="sans" x="248" y="214" font-size="24" text-anchor="middle" fill="{INK}">soccer</text>'
     )
     games = (
-        controller(640, 118)
+        controller(640, 122)
         + f'<text class="sans" x="640" y="214" font-size="24" text-anchor="middle" fill="{INK}">videogames</text>'
     )
     engineering = (
-        git_graph(1000, 118)
+        gear(1000, 122)
         + f'<text class="sans" x="1000" y="214" font-size="24" text-anchor="middle" fill="{INK}">engineering</text>'
     )
     for i, (art, x) in enumerate(((soccer, 248), (games, 640), (engineering, 1000))):
@@ -389,59 +537,86 @@ def picks_stats():
     return json.loads(raw)
 
 
+def xml(text):
+    return (
+        str(text)
+        .replace("&", "&amp;")
+        .replace("<", "&lt;")
+        .replace(">", "&gt;")
+        .replace('"', "&quot;")
+    )
+
+
+def featured_line(featured):
+    if not featured:
+        return "No scored picks yet"
+    match = f"{featured['a']} vs {featured['b']}"
+    if featured["kind"] == "latest":
+        score = featured["score"] or "vs"
+        if featured["score"]:
+            match = f"{featured['a']} {featured['score']} {featured['b']}"
+        result = "correct" if featured["outcome"] == "correct" else "missed"
+        return f"Latest   ·   {match}   ·   picked {featured['pick']}   ·   {result}"
+    when = featured["when"]
+    return f"{when}   ·   {match}   ·   my pick {featured['pick']}"
+
+
 def build_picks():
     stats = picks_stats()
     banner = Banner(8.0)
-    height = 280
-    record = f"{stats['correct']}/{stats['total']}" if stats["total"] else "no results yet"
-    pct = f"{stats['pct']}%" if stats["total"] else ""
+    height = 300
+    record = f"{stats['correct']}/{stats['total']}" if stats["total"] else "—"
+    record_sub = f"{stats['pct']}% correct" if stats["total"] else "no results yet"
     if stats["both"]:
-        versus = (
-            f"me {stats['mine']}/{stats['both']} ({stats['minePct']}%)"
-            f"   vs   model {stats['theirs']}/{stats['both']} ({stats['theirsPct']}%)"
-        )
+        mine = f"{stats['mine']}/{stats['both']}"
+        theirs = f"{stats['theirs']}/{stats['both']}"
+        mine_sub = f"{stats['minePct']}% of shared games"
+        theirs_sub = f"{stats['theirsPct']}% of shared games"
     else:
-        versus = "me vs the model starts after the first shared result"
+        mine = theirs = "—"
+        mine_sub = theirs_sub = "no shared games yet"
+    line = featured_line(stats.get("featured"))
 
     title = (
-        f'<text class="serif" x="72" y="78" font-size="52" letter-spacing="-1" fill="{INK}">picks</text>'
-        f'<text class="sans" x="72" y="112" font-size="18" fill="{MUTED}">calls lock at kickoff</text>'
+        f'<text class="serif" x="64" y="78" font-size="52" letter-spacing="-1" fill="{INK}">picks</text>'
+        f'<text class="sans" x="64" y="114" font-size="20" fill="{MUTED}">'
+        f"I call the match on my phone. The pick locks at kickoff, and this page scores it.</text>"
     )
-    score = (
-        f'<text class="serif" x="1208" y="86" font-size="56" letter-spacing="-1" text-anchor="end" fill="{INK}">{record}</text>'
-        f'<text class="sans" x="1208" y="118" font-size="20" text-anchor="end" fill="{MUTED}">{pct} correct</text>'
+    columns = (
+        ("record", record, record_sub, 213),
+        ("me", mine, mine_sub, 640),
+        ("model", theirs, theirs_sub, 1067),
     )
-    steps = []
-    left = 72
-    gap = 24
-    card_w = (W - left * 2 - gap * 2) / 3
-    for i, (num, name, detail) in enumerate(PICK_STEPS):
-        x = left + i * (card_w + gap)
-        card = (
-            f'<rect x="{x}" y="142" width="{card_w}" height="78" rx="16" fill="#ffffff" fill-opacity=".08" '
-            f'stroke="{LINE}" stroke-opacity=".7"/>'
-            f'<text class="sans" x="{x + 22}" y="174" font-size="16" fill="{MUTED}">{num}</text>'
-            f'<text class="serif" x="{x + 22}" y="202" font-size="28" fill="{INK}">{name}</text>'
-            f'<text class="sans" x="{x + card_w - 18}" y="200" font-size="16" text-anchor="end" fill="{MUTED}">{detail}</text>'
+    bits = []
+    for label, value, sub, x in columns:
+        bits.append(
+            f'<text class="sans" x="{x}" y="168" font-size="15" letter-spacing="1.3" '
+            f'text-anchor="middle" fill="{MUTED}">{xml(label)}</text>'
+            f'<text class="serif" x="{x}" y="222" font-size="48" text-anchor="middle" fill="{INK}">{xml(value)}</text>'
+            f'<text class="sans" x="{x}" y="252" font-size="16" text-anchor="middle" fill="{MUTED}">{xml(sub)}</text>'
         )
-        steps.append(banner.rise(card, 0.25 + i * 0.12, 8.0, y=180, rise=10, amount=6, settle=0.35, hold=True))
+    rules = (
+        f'<line x1="426" y1="156" x2="426" y2="258" stroke="{LINE}" stroke-opacity=".45"/>'
+        f'<line x1="854" y1="156" x2="854" y2="258" stroke="{LINE}" stroke-opacity=".45"/>'
+    )
+    size = 15 if len(line) > 92 else 16
     footer = (
-        f'<text class="sans" x="{W / 2}" y="252" font-size="18" text-anchor="middle" fill="{MUTED}">{versus}</text>'
+        f'<text class="sans" x="{W / 2}" y="282" font-size="{size}" text-anchor="middle" fill="{MUTED}">{xml(line)}</text>'
     )
     body = "\n".join(
         [
             glow(banner, height),
-            banner.rise(title, 0.05, 8.0, y=80, rise=8, amount=6, hold=True),
-            banner.rise(score, 0.15, 8.0, y=90, rise=8, amount=6, hold=True),
-            *steps,
-            banner.rise(footer, 0.55, 8.0, y=244, rise=6, amount=5, hold=True),
+            banner.rise(title, 0.05, 8.0, y=90, rise=8, amount=6, hold=True),
+            banner.rise(rules + "".join(bits), 0.18, 8.0, y=200, rise=10, amount=6, hold=True),
+            banner.rise(footer, 0.32, 8.0, y=274, rise=6, amount=5, hold=True),
         ]
     )
     label = (
-        f"Picks record {record} {pct}. Calls are made on my phone, lock at kickoff, and are scored on this page. {versus}."
+        f"Picks record {record}, {record_sub}. Me {mine}, model {theirs}. "
+        f"Calls are made on my phone, lock at kickoff, and are scored on this page. {line}."
     )
     out = ROOT / "assets" / "picks-banner.svg"
-    out.write_text(svg_doc(banner, height, label, body))
+    out.write_text(svg_doc(banner, height, xml(label), body))
     print(f"wrote {out.relative_to(ROOT)} ({out.stat().st_size / 1024:.1f} KB)")
 
 
