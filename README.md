@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="./assets/picks-banner.svg?v=914084147d" width="100%" alt="Picks record, my calls against the model, and the featured match." />
+  <img src="./assets/picks-banner.svg?v=560f86358f" width="100%" alt="Picks record, my calls against the model, and the featured match." />
 </p>
 
 <div align="center">
