@@ -549,18 +549,32 @@ def xml(text):
     )
 
 
-def featured_line(featured):
+def featured_match(featured):
+    """One centered line: the match, with the picked side in white and nothing under it."""
     if not featured:
-        return "No scored picks yet"
-    match = f"{featured['a']} vs {featured['b']}"
-    if featured["kind"] == "latest":
-        score = featured["score"] or "vs"
-        if featured["score"]:
-            match = f"{featured['a']} {featured['score']} {featured['b']}"
-        result = "correct" if featured["outcome"] == "correct" else "missed"
-        return f"Latest   ·   {match}   ·   picked {featured['pick']}   ·   {result}"
-    when = featured["when"]
-    return f"{when}   ·   {match}   ·   my pick {featured['pick']}"
+        return "", ""
+    pick = featured["pick"]
+    middle = featured["score"] if featured["kind"] == "latest" and featured["score"] else "vs"
+    if pick == "Draw":
+        middle = f"Draw  {middle}" if featured["kind"] == "latest" and featured["score"] else "Draw"
+    left = featured["a"]
+    right = featured["b"]
+    plain = f"{left}   {middle}   {right}"
+    size = 40 if len(plain) <= 34 else 32 if len(plain) <= 46 else 26
+
+    def fill(name):
+        if pick == "Draw":
+            return INK
+        return INK if name == pick else MUTED
+
+    svg = (
+        f'<text class="serif" x="{W / 2}" y="132" font-size="{size}" text-anchor="middle">'
+        f'<tspan fill="{fill(left)}">{xml(left)}</tspan>'
+        f'<tspan fill="{MUTED}">   {xml(middle)}   </tspan>'
+        f'<tspan fill="{fill(right)}">{xml(right)}</tspan>'
+        f"</text>"
+    )
+    return svg, plain
 
 
 def build_picks():
@@ -577,13 +591,9 @@ def build_picks():
     else:
         mine = theirs = "—"
         mine_sub = theirs_sub = "no shared games yet"
-    line = featured_line(stats.get("featured"))
+    match_svg, match_plain = featured_match(stats.get("featured"))
 
-    title = (
-        f'<text class="serif" x="64" y="78" font-size="52" letter-spacing="-1" fill="{INK}">picks</text>'
-        f'<text class="sans" x="64" y="114" font-size="20" fill="{MUTED}">'
-        f"I call the match on my phone. The pick locks at kickoff, and this page scores it.</text>"
-    )
+    title = f'<text class="serif" x="64" y="68" font-size="44" letter-spacing="-1" fill="{INK}">picks</text>'
     columns = (
         ("record", record, record_sub, 213),
         ("me", mine, mine_sub, 640),
@@ -592,31 +602,27 @@ def build_picks():
     bits = []
     for label, value, sub, x in columns:
         bits.append(
-            f'<text class="sans" x="{x}" y="168" font-size="15" letter-spacing="1.3" '
+            f'<text class="sans" x="{x}" y="196" font-size="15" letter-spacing="1.3" '
             f'text-anchor="middle" fill="{MUTED}">{xml(label)}</text>'
-            f'<text class="serif" x="{x}" y="222" font-size="48" text-anchor="middle" fill="{INK}">{xml(value)}</text>'
-            f'<text class="sans" x="{x}" y="252" font-size="16" text-anchor="middle" fill="{MUTED}">{xml(sub)}</text>'
+            f'<text class="serif" x="{x}" y="246" font-size="46" text-anchor="middle" fill="{INK}">{xml(value)}</text>'
+            f'<text class="sans" x="{x}" y="274" font-size="16" text-anchor="middle" fill="{MUTED}">{xml(sub)}</text>'
         )
     rules = (
-        f'<line x1="426" y1="156" x2="426" y2="258" stroke="{LINE}" stroke-opacity=".45"/>'
-        f'<line x1="854" y1="156" x2="854" y2="258" stroke="{LINE}" stroke-opacity=".45"/>'
+        f'<line x1="426" y1="184" x2="426" y2="278" stroke="{LINE}" stroke-opacity=".45"/>'
+        f'<line x1="854" y1="184" x2="854" y2="278" stroke="{LINE}" stroke-opacity=".45"/>'
     )
-    size = 15 if len(line) > 92 else 16
-    footer = (
-        f'<text class="sans" x="{W / 2}" y="282" font-size="{size}" text-anchor="middle" fill="{MUTED}">{xml(line)}</text>'
-    )
-    body = "\n".join(
-        [
-            glow(banner, height),
-            banner.rise(title, 0.05, 8.0, y=90, rise=8, amount=6, hold=True),
-            banner.rise(rules + "".join(bits), 0.18, 8.0, y=200, rise=10, amount=6, hold=True),
-            banner.rise(footer, 0.32, 8.0, y=274, rise=6, amount=5, hold=True),
-        ]
-    )
-    label = (
-        f"Picks record {record}, {record_sub}. Me {mine}, model {theirs}. "
-        f"Calls are made on my phone, lock at kickoff, and are scored on this page. {line}."
-    )
+    # The match lands first. The three columns wait until that entrance has finished.
+    columns_in = 1.15 if match_svg else 0.35
+    parts = [
+        glow(banner, height),
+        banner.rise(title, 0.05, 8.0, y=56, rise=8, amount=6, hold=True),
+    ]
+    if match_svg:
+        parts.append(banner.rise(match_svg, 0.28, 8.0, y=120, rise=12, amount=8, settle=0.5, hold=True))
+    parts.append(banner.rise(rules + "".join(bits), columns_in, 8.0, y=230, rise=12, amount=8, settle=0.5, hold=True))
+    body = "\n".join(parts)
+    featured_bit = f" {match_plain}." if match_plain else ""
+    label = f"Picks record {record}, {record_sub}. Me {mine}, model {theirs}.{featured_bit}"
     out = ROOT / "assets" / "picks-banner.svg"
     svg = svg_doc(banner, height, xml(label), body)
     out.write_text(svg)

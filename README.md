@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="./assets/picks-banner.svg?v=450ad5bd36" width="100%" alt="Picks record, my calls against the model, and the featured match. Calls are made on my phone, lock at kickoff, and are scored on this page." />
+  <img src="./assets/picks-banner.svg?v=914084147d" width="100%" alt="Picks record, my calls against the model, and the featured match." />
 </p>
 
 <div align="center">
