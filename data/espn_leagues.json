@@ -339,6 +339,10 @@
     "name": "Chinese Super League",
     "slug": "chn.1"
   },
+  "10872": {
+    "name": "Brazilian Campeonato Mineiro",
+    "slug": "bra.camp.mineiro"
+  },
   "18000": {
     "name": "CAF Confederation Cup",
     "slug": "caf.confed"
