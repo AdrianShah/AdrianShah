@@ -137,9 +137,9 @@ Second Year **Computer Engineering** student at **York University** and a full-s
 <!-- COMMITS:AUTO:START -->
 <table>
 <tr><th>When</th><th>Repo</th><th>Commit</th><th>Message</th></tr>
-<tr><td>2026-12-21</td><td><a href="https://github.com/AdrianShah/Hivelane"><code>Hivelane</code></a></td><td><a href="https://github.com/AdrianShah/Hivelane/commit/9b822ba8beedacb717f0b7d4eff2c9f186b02a3c"><code>9b822ba</code></a></td><td>Merge pull request #159 from AdrianShah/dependabot/github_a…</td></tr>
-<tr><td>2026-12-12</td><td><a href="https://github.com/AdrianShah/Hivelane"><code>Hivelane</code></a></td><td><a href="https://github.com/AdrianShah/Hivelane/commit/43bfaec40e5499b65b5fd26e74572de4a9d37ec4"><code>43bfaec</code></a></td><td>Fix five CodeQL alerts (#150)  - Remove unreachable return …</td></tr>
-<tr><td>2026-12-08</td><td><a href="https://github.com/AdrianShah/Hivelane"><code>Hivelane</code></a></td><td><a href="https://github.com/AdrianShah/Hivelane/commit/419015b55d0325260d921043ff79be6d1c543342"><code>419015b</code></a></td><td>Merge pull request #146 from AdrianShah/dependabot/npm_and_…</td></tr>
+<tr><td>2026-12-23</td><td><a href="https://github.com/AdrianShah/Hivelane"><code>Hivelane</code></a></td><td><a href="https://github.com/AdrianShah/Hivelane/commit/e9621548e8aafe1d86b30ac38c9ec8daa085576a"><code>e962154</code></a></td><td>Add the cheaper hooks to the Updates page</td></tr>
+<tr><td>2026-12-23</td><td><a href="https://github.com/AdrianShah/Hivelane"><code>Hivelane</code></a></td><td><a href="https://github.com/AdrianShah/Hivelane/commit/d40beb6bf11bb780cdf6db7550fe7810588c7ff3"><code>d40beb6</code></a></td><td>Explain an empty except and drop an unused test import  Bot…</td></tr>
+<tr><td>2026-12-23</td><td><a href="https://github.com/AdrianShah/Hivelane"><code>Hivelane</code></a></td><td><a href="https://github.com/AdrianShah/Hivelane/commit/ee9c37d7df692e6c789eaf5eff1f135c053d3dde"><code>ee9c37d</code></a></td><td>Cut Hivelane's token cost and fix wrong warnings and blocks…</td></tr>
 </table>
 <!-- COMMITS:AUTO:END -->
 
