@@ -415,6 +415,10 @@
     "name": "Under-21 International Friendly",
     "slug": "fifa.friendly_u21"
   },
+  "20219": {
+    "name": "AFC Asian Cup",
+    "slug": "afc.asian.cup"
+  },
   "20226": {
     "name": "English Women's FA Cup",
     "slug": "eng.w.fa"
