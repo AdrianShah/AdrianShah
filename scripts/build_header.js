@@ -20,7 +20,7 @@ const OUT = path.join(__dirname, "..", "assets", "header.svg");
 
 const NAME = "ADRIAN SHAHNAZARI";
 const SUBTITLE = "COMP ENG @ LASSONDE";
-const SLOGAN = ["SIDE PROJECTS THAT GOT", "OUT OF HAND"];
+const ROLES = ["HARDWARE", "SOFTWARE", "HACKATHONS"];
 const PROJECTS = [
   { icon: "hive", name: "HIVELANE", line: "NO MORE AI AGENT COLLISIONS" },
   { icon: "ball", name: "PICKS", line: "ME VS MY OWN C++ MODEL" },
@@ -33,8 +33,8 @@ const WINS = [
 ];
 const CLOSER = ["LOOKING FOR", "2027 INTERNSHIPS"];
 const ALT =
-  "Adrian Shahnazari Darcheh, computer engineering at Lassonde, York University. Side projects that got out of hand: " +
-  "Hivelane, Picks. Winner: Elenchus, Best Use of ElevenLabs at Cursor x Toronto Tech Week, and HumanCraft at Hack the North 2026. " +
+  "Adrian Shahnazari Darcheh, computer engineering at Lassonde, York University. Hardware, software, hackathons. " +
+  "Projects: Hivelane, Picks. Winner: Elenchus, Best Use of ElevenLabs at Cursor x Toronto Tech Week, and HumanCraft at Hack the North 2026. " +
   "Looking for 2027 internships.";
 
 // ---------------------------------------------------------------- board
@@ -166,7 +166,7 @@ function textBitmap(text) {
  */
 function enlarge(bmp, n) {
   if (n === 1) return bmp;
-  if (n === 4 || n === 6) return enlarge(enlarge(bmp, 2), n / 2);
+  if (n === 4) return enlarge(enlarge(bmp, 2), 2);
   const at = (x, y) => (bmp[y] && bmp[y][x]) || null;
   const out = Array.from({ length: bmp.length * n }, () => []);
   bmp.forEach((row, y) =>
@@ -221,11 +221,11 @@ function draw(bmp, x0, y0, color) {
     .join("");
 }
 
-function text(str, { y, size = 1, color = WHITE, x = null, bleed = false }) {
+function text(str, { y, size = 1, color = WHITE, x = null }) {
   const bmp = enlarge(textBitmap(str), size);
   const w = bmp[0].length;
   const left = x === null ? Math.round((COLS - w) / 2) : x;
-  if (!bleed && (left < 2 || left + w > COLS - 2)) throw new Error(`"${str}" is ${w} LEDs wide and does not fit`);
+  if (left < 2 || left + w > COLS - 2) throw new Error(`"${str}" is ${w} LEDs wide and does not fit`);
   return draw(bmp, left, y, color);
 }
 
@@ -306,7 +306,7 @@ function slide(inner, tIn, tOut) {
 
 // ---------------------------------------------------------------- scenes
 
-const T = { slogan: 2.4, projects: 5.9, win: 9.1, closer: 14.2, name: LOOP - ROLL };
+const T = { roles: 2.4, projects: 5.9, win: 9.1, closer: 14.2, name: LOOP - ROLL };
 
 /** A small ball dribbles along the bottom of the board while the name is up. */
 function dribble() {
@@ -329,26 +329,53 @@ function sceneName() {
   const board = text(NAME, { y: 9, size: 2 }) + text(SUBTITLE, { y: 30, color: BLUE });
   return animate(board, [
     [0, at(0, 0)],
-    [T.slogan, at(0, 0), rollSteps],
-    [T.slogan + ROLL, at(0, -ROWS)],
+    [T.roles, at(0, 0), rollSteps],
+    [T.roles + ROLL, at(0, -ROWS)],
     [T.name, at(0, ROWS), rollSteps],
     [LOOP, at(0, 0)],
   ]);
 }
 
-/** "OUT OF HAND" does what it says: it grows until it no longer fits the board. */
-function sceneSlogan() {
-  const [setup, punch] = SLOGAN;
-  const t = T.slogan + ROLL + 0.45;
-  const end = T.projects;
-  return (
-    roll(text(setup, { y: 6, color: BLUE }), T.slogan, end - 0.45 - ROLL) +
-    flash(text(punch, { y: 27, size: 1 }), t, t + 0.3) +
-    flash(text(punch, { y: 23, size: 2 }), t + 0.3, t + 0.6) +
-    flash(text(punch, { y: 20, size: 3 }), t + 0.6, end - 0.45) +
-    flash(text(punch, { y: 11, size: 4, color: AMBER, bleed: true }), end - 0.45, end - 0.27) +
-    flash(text(punch, { y: 4, size: 6, color: AMBER, bleed: true }), end - 0.27, end)
-  );
+/** Show only the part of a drawing inside a box, measured in LEDs. */
+function crop(inner, x, y, w, h) {
+  const id = `k${uid++}`;
+  return `<clipPath id="${id}"><rect x="${x - 0.5}" y="${y - 0.5}" width="${w}" height="${h}"/></clipPath><g clip-path="url(#${id})">${inner}</g>`;
+}
+
+/** One role at a time in big type, with a bar per role that fills like a shot clock. */
+function sceneRoles() {
+  const colors = [BLUE, WHITE, AMBER];
+  const start = T.roles + ROLL;
+  const each = (T.projects - start) / ROLES.length;
+  const [swap, travel] = [0.24, 34];
+  const [barW, gap, barY] = [56, 4, 39];
+  const left = Math.round((COLS - ROLES.length * barW - (ROLES.length - 1) * gap) / 2);
+  const bar = (color) => draw(Array.from({ length: 3 }, () => Array(barW).fill(1)), 0, 0, color);
+
+  const words = ROLES.map((role, i) => {
+    const [from, to] = [start + i * each, start + (i + 1) * each];
+    const frames = i ? [[0, at(0, travel)], [from, at(0, travel), "steps(17,end)"], [from + swap, at(0, 0)]] : [[0, at(0, 0)]];
+    if (i < ROLES.length - 1) frames.push([to, at(0, 0), "steps(17,end)"], [to + swap, at(0, -travel)]);
+    return animate(text(role, { y: 9, size: 3, color: colors[i % colors.length] }), frames);
+  }).join("");
+
+  const bars = ROLES.map((_, i) => {
+    const x = left + i * (barW + gap);
+    const fill = animate(bar(colors[i % colors.length]), [
+      [0, at(-barW - 2, 0)],
+      [start + i * each, at(-barW - 2, 0), `steps(${barW / 2 + 1},end)`],
+      [start + (i + 1) * each, at(0, 0)],
+    ]);
+    return `<g transform="translate(${x} ${barY})">${bar("#1d3157")}${crop(fill, 0, 0, barW, 3)}</g>`;
+  }).join("");
+
+  return animate(crop(words, 0, 0, COLS, travel) + bars, [
+    [0, at(0, ROWS)],
+    [T.roles, at(0, ROWS), rollSteps],
+    [start, at(0, 0)],
+    [T.projects, at(0, 0), slideSteps],
+    [T.projects + ROLL, at(-COLS, 0)],
+  ]);
 }
 
 function sceneProjects() {
@@ -403,7 +430,7 @@ function sceneCloser() {
 // ---------------------------------------------------------------- output
 
 function build() {
-  const scenes = sceneName() + dribble() + sceneSlogan() + sceneProjects() + sceneWin() + sceneCloser();
+  const scenes = sceneName() + dribble() + sceneRoles() + sceneProjects() + sceneWin() + sceneCloser();
   const unlit = Array.from({ length: ROWS }, (_, y) => `M0 ${y}h${COLS - 1}.01`).join("");
   const w = COLS * PITCH;
   const h = ROWS * PITCH;

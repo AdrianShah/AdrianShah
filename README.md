@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://adrianshahnazari.vercel.app/"><img src="./assets/header.svg" width="100%" alt="Adrian Shahnazari Darcheh, computer engineering at Lassonde, York University. Side projects that got out of hand: Hivelane, Picks. Winner: Elenchus, Best Use of ElevenLabs at Cursor x Toronto Tech Week, and HumanCraft at Hack the North 2026. Looking for 2027 internships." /></a>
+<a href="https://adrianshahnazari.vercel.app/"><img src="./assets/header.svg" width="100%" alt="Adrian Shahnazari Darcheh, computer engineering at Lassonde, York University. Hardware, software, hackathons. Projects: Hivelane, Picks. Winner: Elenchus, Best Use of ElevenLabs at Cursor x Toronto Tech Week, and HumanCraft at Hack the North 2026. Looking for 2027 internships." /></a>
 
 <p>
   <a href="https://adrianshahnazari.vercel.app/"><img src="https://img.shields.io/badge/Website-adrianshahnazari.vercel.app-0aa?style=flat-square" alt="Website" /></a>
