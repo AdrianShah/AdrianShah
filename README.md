@@ -27,6 +27,12 @@ My calls on upcoming matches, made on my phone and stored in [`data/picks.json`]
 
 <p align="center"><b>Record: 138/202 (68%)</b> · Basketball: 12/14 (86%) · NBA: 2/3 (67%) · NHL: 1/2 (50%) · Soccer: 123/183 (67%)</p>
 
+| When | Match | Competition | My pick | Model |
+|---|---|---|---|---|
+| Dec 29, 2026 | <img src="https://a.espncdn.com/i/teamlogos/soccer/500/367.png" width="20" height="20" alt="" /> Tottenham Hotspur vs <img src="https://a.espncdn.com/i/teamlogos/soccer/500/331.png" width="20" height="20" alt="" /> Brighton & Hove Albion | English Premier League | <img src="https://a.espncdn.com/i/teamlogos/soccer/500/331.png" width="20" height="20" alt="" /> Brighton & Hove Albion | <img src="https://a.espncdn.com/i/teamlogos/soccer/500/331.png" width="20" height="20" alt="" /> Brighton & Hove Albion <sub>50%</sub> |
+| Dec 29, 2026 | <img src="https://a.espncdn.com/i/teamlogos/soccer/500/306.png" width="20" height="20" alt="" /> Hull City vs <img src="https://a.espncdn.com/i/teamlogos/soccer/500/357.png" width="20" height="20" alt="" /> Leeds United | English Premier League | Draw | <img src="https://a.espncdn.com/i/teamlogos/soccer/500/357.png" width="20" height="20" alt="" /> Leeds United <sub>45%</sub> |
+| Dec 29, 2026 | <img src="https://a.espncdn.com/i/teamlogos/soccer/500/368.png" width="20" height="20" alt="" /> Everton vs <img src="https://a.espncdn.com/i/teamlogos/soccer/500/382.png" width="20" height="20" alt="" /> Manchester City | English Premier League | <img src="https://a.espncdn.com/i/teamlogos/soccer/500/382.png" width="20" height="20" alt="" /> Manchester City | <img src="https://a.espncdn.com/i/teamlogos/soccer/500/382.png" width="20" height="20" alt="" /> Manchester City <sub>62%</sub> |
+
 <details><summary>Recent results</summary>
 
 | Date | Match | Pick | Result | Me | Model |
