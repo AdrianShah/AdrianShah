@@ -475,6 +475,10 @@
     "name": "Saudi Pro League",
     "slug": "ksa.1"
   },
+  "22057": {
+    "name": "Saudi King's Cup",
+    "slug": "ksa.kings.cup"
+  },
   "22059": {
     "name": "USL Cup",
     "slug": "usa.usl.l1.cup"
