@@ -23,7 +23,7 @@ Second Year **Computer Engineering** student at **York University** and a full-s
 My calls on upcoming matches, made on my phone and stored in [`data/picks.json`](./data/picks.json).
 
 <!-- PREDICTIONS:AUTO:START -->
-<table align="center"><tr><td align="center" width="38%"><img src="https://a.espncdn.com/i/teamlogos/soccer/500/86.png" width="56" height="56" alt="" /><br/><b>Real Madrid</b></td><td align="center" width="24%">vs<br/><sub>Spanish LALIGA<br/>5-0</sub></td><td align="center" width="38%"><img src="https://a.espncdn.com/i/teamlogos/soccer/500/97.png" width="56" height="56" alt="" /><br/><b>Osasuna</b></td></tr><tr><td colspan="3" align="center">Latest result: ✅ picked <b>Real Madrid</b></td></tr></table>
+<table align="center"><tr><td align="center" width="38%"><img src="https://a.espncdn.com/i/teamlogos/soccer/500/367.png" width="56" height="56" alt="" /><br/><b>Tottenham Hotspur</b></td><td align="center" width="24%">vs<br/><sub>English Premier League<br/>Today 2:30 PM EST</sub></td><td align="center" width="38%"><img src="https://a.espncdn.com/i/teamlogos/soccer/500/331.png" width="56" height="56" alt="" /><br/><b>Brighton & Hove Albion</b></td></tr><tr><td colspan="3" align="center">🎯 <b>My pick: Brighton & Hove Albion</b></td></tr></table>
 
 <p align="center"><b>Record: 138/202 (68%)</b> · Basketball: 12/14 (86%) · NBA: 2/3 (67%) · NHL: 1/2 (50%) · Soccer: 123/183 (67%)</p>
 
@@ -51,7 +51,7 @@ My calls on upcoming matches, made on my phone and stored in [`data/picks.json`]
 </details>
 
 <p align="center">🤖 <b>Me vs the Model</b>: on the 148 games we both called, <b>me 101/148 (68%)</b> vs <b>the model 103/148 (70%)</b>.<br/>
-<sub>Across all 6811 of its decided picks the model is 3632/6811 (53%), Brier 0.571. <a href="https://c-sports-predictor.vercel.app">Every prediction it makes →</a></sub></p>
+<sub>Across all 6822 of its decided picks the model is 3638/6822 (53%), Brier 0.571. <a href="https://c-sports-predictor.vercel.app">Every prediction it makes →</a></sub></p>
 
 <sub>Picks lock at kickoff and are committed from my phone, so git history is the audit trail. Draw is a valid pick; knockout ties are settled by extra time and penalties. Cancelled matches are void. Times in Toronto. The model's picks come from [C-Sports-Predictor](https://github.com/AdrianShah/C-Sports-Predictor) and follow the same rules.</sub>
 <!-- PREDICTIONS:AUTO:END -->
