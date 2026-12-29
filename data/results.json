@@ -2403,5 +2403,41 @@
     "winner": "Arsenal",
     "score": "4-1",
     "finishedAt": "2026-12-14T01:15:10.414Z"
+  },
+  "espn:soccer:all:401879186": {
+    "sport": "soccer",
+    "competition": "English Premier League",
+    "a": "Tottenham Hotspur",
+    "b": "Brighton & Hove Albion",
+    "scheduledAt": "2026-12-29T19:30:00.000Z",
+    "aLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/367.png",
+    "bLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/331.png",
+    "winner": "draw",
+    "score": "1-1",
+    "finishedAt": "2026-12-29T23:52:44.096Z"
+  },
+  "espn:soccer:all:401879192": {
+    "sport": "soccer",
+    "competition": "English Premier League",
+    "a": "Everton",
+    "b": "Manchester City",
+    "scheduledAt": "2026-12-29T20:15:00.000Z",
+    "aLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/368.png",
+    "bLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/382.png",
+    "winner": "draw",
+    "score": "0-0",
+    "finishedAt": "2026-12-29T23:52:44.211Z"
+  },
+  "espn:soccer:all:401879190": {
+    "sport": "soccer",
+    "competition": "English Premier League",
+    "a": "Hull City",
+    "b": "Leeds United",
+    "scheduledAt": "2026-12-29T19:30:00.000Z",
+    "aLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/306.png",
+    "bLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/357.png",
+    "winner": "Leeds United",
+    "score": "0-5",
+    "finishedAt": "2026-12-29T23:52:44.285Z"
   }
 }
