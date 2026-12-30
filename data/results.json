@@ -2439,5 +2439,53 @@
     "winner": "Leeds United",
     "score": "0-5",
     "finishedAt": "2026-12-29T23:52:44.285Z"
+  },
+  "espn:soccer:all:401879189": {
+    "sport": "soccer",
+    "competition": "English Premier League",
+    "a": "Ipswich Town",
+    "b": "Chelsea",
+    "scheduledAt": "2026-12-30T20:15:00.000Z",
+    "aLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/373.png",
+    "bLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/363.png",
+    "winner": "Chelsea",
+    "score": "0-4",
+    "finishedAt": "2026-12-30T23:53:51.278Z"
+  },
+  "apib:508778": {
+    "sport": "basketball",
+    "competition": "Euroleague",
+    "a": "Lyon-Villeurbanne",
+    "b": "Olympiacos",
+    "scheduledAt": "2026-12-30T19:00:00.000Z",
+    "aLogo": "https://media.api-sports.io/basketball/teams/26.png",
+    "bLogo": "https://media.api-sports.io/basketball/teams/1542.png",
+    "winner": "Olympiacos",
+    "score": "83-109",
+    "finishedAt": "2026-12-30T23:53:51.835Z"
+  },
+  "espn:soccer:all:401879187": {
+    "sport": "soccer",
+    "competition": "English Premier League",
+    "a": "Newcastle United",
+    "b": "Nottingham Forest",
+    "scheduledAt": "2026-12-30T19:30:00.000Z",
+    "aLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/361.png",
+    "bLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/393.png",
+    "winner": "draw",
+    "score": "2-2",
+    "finishedAt": "2026-12-30T23:53:51.886Z"
+  },
+  "espn:soccer:all:401878730": {
+    "sport": "soccer",
+    "competition": "English Premier League",
+    "a": "Coventry City",
+    "b": "Brentford",
+    "scheduledAt": "2026-12-30T19:30:00.000Z",
+    "aLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/388.png",
+    "bLogo": "https://a.espncdn.com/i/teamlogos/soccer/500/337.png",
+    "winner": "Brentford",
+    "score": "1-3",
+    "finishedAt": "2026-12-30T23:53:51.969Z"
   }
 }
