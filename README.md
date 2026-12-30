@@ -27,6 +27,12 @@ My calls on upcoming matches, made on my phone and stored in [`data/picks.json`]
 
 <p align="center"><b>Record: 138/205 (67%)</b> · Basketball: 12/14 (86%) · NBA: 2/3 (67%) · NHL: 1/2 (50%) · Soccer: 123/186 (66%)</p>
 
+| When | Match | Competition | My pick | Model |
+|---|---|---|---|---|
+| Dec 30, 2026 | <img src="https://media.api-sports.io/basketball/teams/26.png" width="20" height="20" alt="" /> Lyon-Villeurbanne vs <img src="https://media.api-sports.io/basketball/teams/1542.png" width="20" height="20" alt="" /> Olympiacos | Euroleague | <img src="https://media.api-sports.io/basketball/teams/1542.png" width="20" height="20" alt="" /> Olympiacos | — |
+| Dec 30, 2026 | <img src="https://a.espncdn.com/i/teamlogos/soccer/500/361.png" width="20" height="20" alt="" /> Newcastle United vs <img src="https://a.espncdn.com/i/teamlogos/soccer/500/393.png" width="20" height="20" alt="" /> Nottingham Forest | English Premier League | <img src="https://a.espncdn.com/i/teamlogos/soccer/500/361.png" width="20" height="20" alt="" /> Newcastle United | <img src="https://a.espncdn.com/i/teamlogos/soccer/500/361.png" width="20" height="20" alt="" /> Newcastle United <sub>45%</sub> |
+| Dec 30, 2026 | <img src="https://a.espncdn.com/i/teamlogos/soccer/500/373.png" width="20" height="20" alt="" /> Ipswich Town vs <img src="https://a.espncdn.com/i/teamlogos/soccer/500/363.png" width="20" height="20" alt="" /> Chelsea | English Premier League | <img src="https://a.espncdn.com/i/teamlogos/soccer/500/363.png" width="20" height="20" alt="" /> Chelsea | <img src="https://a.espncdn.com/i/teamlogos/soccer/500/363.png" width="20" height="20" alt="" /> Chelsea <sub>59%</sub> |
+
 <details><summary>Recent results</summary>
 
 | Date | Match | Pick | Result | Me | Model |
