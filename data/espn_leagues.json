@@ -87,6 +87,10 @@
     "name": "CONMEBOL Libertadores",
     "slug": "conmebol.libertadores"
   },
+  "2265": {
+    "name": "Brazilian Campeonato Carioca",
+    "slug": "bra.camp.carioca"
+  },
   "2272": {
     "name": "Brazilian Campeonato Gaucho",
     "slug": "bra.camp.gaucho"
